@@ -52,11 +52,18 @@ class TraceAnalyzerAgent(BaseAgent):
         self.send("system.log", {"status": "parsed", "stage": "TraceAnalyzer",
                                   "topics_found": topic_count})
 
-        # Step 3: Build student index
-        student_index = self._build_index(parsed_data)
+        # Step 3: Build student index (grounded in the session date when memory is active)
+        memory_agent = self.read_memory("__memory_agent__")
+        session_now = memory_agent.stm.session.get("now") if (memory_agent and memory_agent.stm) else None
+        student_index = self._build_index(parsed_data, now=session_now)
         self.write_memory("student_index", student_index)
         self.send("system.log", {"status": "index_built", "stage": "TraceAnalyzer",
                                   "student_id": student_index["student_profile"]["student_id"]})
+
+        # Task 3: compute the delta snapshot now that the index exists, so the
+        # LLM summary and every downstream agent can reason about change, not state.
+        if memory_agent:
+            memory_agent.compute_delta(student_index)
 
         # Step 4: LLM summary (with fallback)
         try:
@@ -155,9 +162,14 @@ class TraceAnalyzerAgent(BaseAgent):
             "sessions": raw_data["session_timestamps"],
         }
 
-    def _build_index(self, parsed_data):
+    def _build_index(self, parsed_data, now=None):
         topic_map = parsed_data["topic_map"]
-        now = datetime.now(timezone.utc)
+        # "now" is grounded in the session date (provided by MemoryAgent) so that
+        # days_since_last_activity is meaningful; falls back to wall-clock otherwise.
+        if now is None:
+            now = datetime.now(timezone.utc)
+        elif isinstance(now, str):
+            now = parse_timestamp(now)
         index = {"student_profile": parsed_data["student_profile"],
                  "question_bank": parsed_data["question_bank"], "topics": {}, "summary": {}}
 
@@ -243,4 +255,11 @@ class TraceAnalyzerAgent(BaseAgent):
                 for err in stats["unresolved_errors"]:
                     lines.append(f"  UNRESOLVED: {err['specific_issue']} (x{err['repeat_count']})")
             lines.append("")
+        # Task 3: append longitudinal context (delta + trajectory) when memory is active.
+        memory_agent = self.read_memory("__memory_agent__")
+        if memory_agent:
+            ctx = memory_agent.get_context_for("TraceAnalyzer")
+            if ctx:
+                lines.append("")
+                lines.append(ctx)
         return "\n".join(lines)

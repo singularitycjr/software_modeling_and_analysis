@@ -1,8 +1,13 @@
+let trajectoryChart = null;
+
 document.addEventListener("DOMContentLoaded", () => {
     loadTrace();
     loadQuestions();
     loadResults();
+    loadMemory();
     document.getElementById("runAnalysisBtn").addEventListener("click", runAnalysis);
+    const replayBtn = document.getElementById("runReplayBtn");
+    if (replayBtn) replayBtn.addEventListener("click", runReplay);
 });
 
 async function loadTrace() {
@@ -291,6 +296,131 @@ async function runAnalysis() {
             setTimeout(() => status.innerText = "", 4000);
         } else {
             status.innerHTML = `<span class="text-danger">Failed: ${(data.stderr || data.error || '').substring(0, 200)}</span>`;
+        }
+    } catch (e) {
+        status.innerHTML = '<span class="text-danger">Request failed</span>';
+    } finally { btn.disabled = false; }
+}
+
+// ===================== Task 3: Longitudinal Memory =====================
+async function loadMemory() {
+    try {
+        const resp = await fetch('/api/memory');
+        if (!resp.ok) return;
+        const data = await resp.json();
+        const ltm = data.ltm;
+        if (!ltm) {
+            document.getElementById("memoryStatus").innerText =
+                "No long-term memory yet — run the multi-session replay to build a longitudinal profile.";
+            return;
+        }
+        document.getElementById("memoryStatus").innerHTML =
+            `Student <b>${ltm.student_id}</b> &middot; ${ltm.total_sessions} sessions &middot; risk <b>${ltm.global_risk_level || '?'}</b> &middot; tags: ${(ltm.behavioral_tags || []).join(', ') || '—'}`;
+        renderTrajectory(ltm);
+        renderEffectiveness(ltm.nudge_effectiveness || {});
+        renderRisk(ltm);
+        renderSessions(ltm.session_index || []);
+        renderDelta(ltm.session_index || []);
+    } catch (e) { console.error(e); }
+}
+
+function renderTrajectory(ltm) {
+    const traj = ltm.mastery_trajectory || {};
+    const topics = Object.keys(traj).sort((a, b) => traj[b].length - traj[a].length).slice(0, 9);
+    if (topics.length === 0) return;
+    const n = Math.max(...topics.map(t => traj[t].length));
+    const labels = Array.from({ length: n }, (_, i) => `S${i + 1}`);
+    const palette = ["#0d6efd", "#dc3545", "#198754", "#ffc107", "#6610f2", "#0dcaf0", "#fd7e14", "#20c997", "#d63384"];
+    const datasets = topics.map((t, i) => ({
+        label: t,
+        data: Array.from({ length: n }, (_, j) => traj[t][j] != null ? +(traj[t][j].accuracy * 100).toFixed(0) : null),
+        borderColor: palette[i % palette.length],
+        backgroundColor: 'transparent', tension: 0.25, spanGaps: true,
+        pointRadius: 3,
+    }));
+    const ctx = document.getElementById('trajectoryChart');
+    if (!ctx) return;
+    if (trajectoryChart) trajectoryChart.destroy();
+    trajectoryChart = new Chart(ctx, {
+        type: 'line', data: { labels, datasets },
+        options: {
+            responsive: true,
+            plugins: { legend: { labels: { boxWidth: 12, font: { size: 10 } } }, tooltip: { callbacks: { label: c => `${c.dataset.label}: ${c.parsed.y}%` } } },
+            scales: { y: { min: 0, max: 100, title: { display: true, text: 'Accuracy %' } } },
+        },
+    });
+}
+
+function renderDelta(sessionIndex) {
+    const el = document.getElementById('memoryDelta');
+    const last = sessionIndex[sessionIndex.length - 1];
+    if (!last) { el.innerHTML = '<span class="text-muted">No data</span>'; return; }
+    const chip = (arr, cls) => (arr && arr.length)
+        ? arr.map(x => `<span class="badge ${cls} me-1">${x}</span>`).join('') : '<span class="text-muted">none</span>';
+    el.innerHTML = `
+        <div class="mb-2"><b>${last.session}</b> &middot; avg accuracy <b>${((last.avg_accuracy || 0) * 100).toFixed(0)}%</b>
+        &middot; gaps ${last.gaps_found} &middot; nudges ${last.nudges_sent}</div>
+        <div class="row g-2">
+            <div class="col-md-6"><h6 class="text-success small">Improved topics (+10pp)</h6><div>${chip(last.improved_topics, 'bg-success')}</div></div>
+            <div class="col-md-6"><h6 class="text-danger small">Regressed topics (-10pp)</h6><div>${chip(last.regressed_topics, 'bg-danger')}</div></div>
+            <div class="col-md-6"><h6 class="text-primary small">Resolved errors</h6><div>${chip(last.resolved_errors, 'bg-primary')}</div></div>
+            <div class="col-md-6"><h6 class="text-warning text-dark small">New errors</h6><div>${chip(last.new_errors, 'bg-warning text-dark')}</div></div>
+        </div>`;
+}
+
+function renderEffectiveness(eff) {
+    const el = document.getElementById('memoryEffectiveness');
+    const types = Object.keys(eff);
+    if (!types.length || types.every(t => eff[t].sent === 0)) {
+        el.innerHTML = '<span class="text-muted">No nudges resolved yet</span>'; return;
+    }
+    el.innerHTML = types.map(t => {
+        const v = eff[t]; const rate = (v.rate || 0) * 100;
+        return `<div class="mb-2">
+            <div class="d-flex justify-content-between"><span class="text-capitalize fw-bold">${t}</span>
+            <small>sent ${v.sent} &middot; acted_on ${v.acted_on}</small></div>
+            <div class="progress" style="height:14px;"><div class="progress-bar bg-success" style="width:${rate}%">${rate.toFixed(0)}%</div></div>
+        </div>`;
+    }).join('');
+}
+
+function renderRisk(ltm) {
+    const el = document.getElementById('memoryRisk');
+    const risk = (ltm.mastery_estimates) ? Object.entries(ltm.mastery_estimates).filter(([, e]) => e.regression_risk) : [];
+    if (!risk.length) {
+        el.innerHTML = '<span class="text-muted">No regression risk (no mastered topic has decayed below proficiency).</span>'; return;
+    }
+    el.innerHTML = risk.map(([t, e]) => `<div class="border-start border-danger border-3 ps-2 mb-2">
+        <strong>${t}</strong><br><small class="text-muted">mastered ${(e.mastery_base * 100).toFixed(0)}% &rarr; decayed ${(e.mastery * 100).toFixed(0)}% (${e.mastery_level}), ${e.days_since_last_activity}d unvisited</small>
+    </div>`).join('');
+}
+
+function renderSessions(sessionIndex) {
+    const el = document.getElementById('memorySessions');
+    if (!sessionIndex.length) { el.innerHTML = '<span class="text-muted">No data</span>'; return; }
+    el.innerHTML = `<table class="table table-sm mb-0"><thead><tr><th>Sess</th><th>Avg acc</th><th>↑</th><th>↓</th></tr></thead><tbody>` +
+        sessionIndex.map(s => `<tr><td>${s.session}</td>
+            <td>${((s.avg_accuracy || 0) * 100).toFixed(0)}%</td>
+            <td class="text-success">${s.topics_improved || 0}</td>
+            <td class="text-danger">${s.topics_regressed || 0}</td></tr>`).join('') +
+        `</tbody></table>`;
+}
+
+async function runReplay() {
+    const btn = document.getElementById("runReplayBtn");
+    const status = document.getElementById("replayStatus");
+    btn.disabled = true;
+    status.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Running 9-session replay (simulation mode, ~30s)...';
+    try {
+        const resp = await fetch('/api/replay', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+        const data = await resp.json();
+        if (data.success) {
+            status.innerHTML = '<span class="text-success">Replay complete — loading longitudinal memory...</span>';
+            await loadMemory();
+            await loadResults();
+            setTimeout(() => status.innerText = "", 6000);
+        } else {
+            status.innerHTML = `<span class="text-danger">Failed: ${(data.stderr || data.error || '').substring(0, 300)}</span>`;
         }
     } catch (e) {
         status.innerHTML = '<span class="text-danger">Request failed</span>';

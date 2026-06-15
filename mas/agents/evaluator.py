@@ -96,6 +96,12 @@ class EvaluatorAgent(BaseAgent):
         lines.append("\nRule-based gaps:")
         for g in gap_result["rule_based_gaps"]:
             lines.append(f"  - {g['topic']}: {[f['type'] for f in g['flags']]}")
+        # Task 3: evaluate against the student's trajectory so progress is acknowledged.
+        memory_agent = self.read_memory("__memory_agent__")
+        if memory_agent:
+            ctx = memory_agent.get_context_for("Evaluator")
+            if ctx:
+                lines.append("\n" + ctx)
         return "\n".join(lines)
 
     def _build_nudge_eval_input(self, nudge_result, gap_result):
@@ -115,4 +121,10 @@ class EvaluatorAgent(BaseAgent):
                 lines.append(f"    Reflection: {n.get('reflection_nudge', '?')}")
         else:
             lines.append(str(nudges))
+        # Task 3: trajectory-aware evaluation (acknowledge improving/persistent gaps).
+        memory_agent = self.read_memory("__memory_agent__")
+        if memory_agent:
+            ctx = memory_agent.get_context_for("Evaluator")
+            if ctx:
+                lines.append("\n" + ctx)
         return "\n".join(lines)

@@ -1,5 +1,18 @@
 [
   {
+    "sender": "MemoryAgent",
+    "topic": "system.log",
+    "payload": {
+      "status": "memory_session_init",
+      "stage": "MemoryAgent",
+      "student_id": "STU_2023001",
+      "session_id": "sess_20260615135229",
+      "prior_sessions": 9
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-15T21:52:29.593253"
+  },
+  {
     "sender": "TraceAnalyzer",
     "topic": "system.log",
     "payload": {
@@ -7,7 +20,7 @@
       "stage": "TraceAnalyzer"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:35:30.730792"
+    "timestamp": "2026-06-15T21:52:29.593253"
   },
   {
     "sender": "TraceAnalyzer",
@@ -20,7 +33,7 @@
       "errors": 12
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:35:30.731792"
+    "timestamp": "2026-06-15T21:52:29.593253"
   },
   {
     "sender": "TraceAnalyzer",
@@ -31,7 +44,7 @@
       "topics_found": 28
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:35:30.731792"
+    "timestamp": "2026-06-15T21:52:29.593253"
   },
   {
     "sender": "TraceAnalyzer",
@@ -42,7 +55,21 @@
       "student_id": "STU_2023001"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:35:30.732791"
+    "timestamp": "2026-06-15T21:52:29.593253"
+  },
+  {
+    "sender": "MemoryAgent",
+    "topic": "system.log",
+    "payload": {
+      "status": "memory_delta_computed",
+      "stage": "MemoryAgent",
+      "improved": 0,
+      "regressed": 4,
+      "resolved_errors": 0,
+      "first_session": false
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-15T21:52:29.593253"
   },
   {
     "sender": "TraceAnalyzer",
@@ -52,7 +79,7 @@
       "stage": "TraceAnalyzer"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:35:54.772825"
+    "timestamp": "2026-06-15T21:52:29.906224"
   },
   {
     "sender": "TraceAnalyzer",
@@ -63,7 +90,7 @@
       "pattern_count": 3
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:35:54.772825"
+    "timestamp": "2026-06-15T21:52:29.906224"
   },
   {
     "sender": "TraceAnalyzer",
@@ -73,7 +100,7 @@
       "stage": "TraceAnalyzer"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:35:54.772825"
+    "timestamp": "2026-06-15T21:52:29.906224"
   },
   {
     "sender": "GapDetector",
@@ -83,7 +110,7 @@
       "stage": "GapDetector"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:35:54.775875"
+    "timestamp": "2026-06-15T21:52:29.912533"
   },
   {
     "sender": "GapDetector",
@@ -91,10 +118,10 @@
     "payload": {
       "status": "rule_gaps_found",
       "stage": "GapDetector",
-      "count": 28
+      "count": 21
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:35:54.775875"
+    "timestamp": "2026-06-15T21:52:29.912533"
   },
   {
     "sender": "GapDetector",
@@ -104,7 +131,7 @@
       "stage": "GapDetector"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:37:26.529298"
+    "timestamp": "2026-06-15T21:52:30.216834"
   },
   {
     "sender": "GapDetector",
@@ -114,7 +141,7 @@
       "stage": "GapDetector"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:37:26.529298"
+    "timestamp": "2026-06-15T21:52:30.216834"
   },
   {
     "sender": "Evaluator",
@@ -124,7 +151,7 @@
       "stage": "Evaluator"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:37:26.529298"
+    "timestamp": "2026-06-15T21:52:30.216834"
   },
   {
     "sender": "Evaluator",
@@ -132,11 +159,11 @@
     "payload": {
       "status": "gap_evaluation_done",
       "stage": "Evaluator",
-      "score": "3",
-      "approved": "false"
+      "score": 8,
+      "approved": true
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:37:45.092941"
+    "timestamp": "2026-06-15T21:52:30.521925"
   },
   {
     "sender": "NudgeGenerator",
@@ -146,7 +173,7 @@
       "stage": "NudgeGenerator"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:37:45.096945"
+    "timestamp": "2026-06-15T21:52:30.527919"
   },
   {
     "sender": "NudgeGenerator",
@@ -154,10 +181,10 @@
     "payload": {
       "status": "questions_selected",
       "stage": "NudgeGenerator",
-      "count": 25
+      "count": 18
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:37:45.098040"
+    "timestamp": "2026-06-15T21:52:30.528921"
   },
   {
     "sender": "NudgeGenerator",
@@ -167,7 +194,7 @@
       "stage": "NudgeGenerator"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:39:16.810989"
+    "timestamp": "2026-06-15T21:52:30.832790"
   },
   {
     "sender": "NudgeGenerator",
@@ -177,7 +204,7 @@
       "stage": "NudgeGenerator"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:39:16.811990"
+    "timestamp": "2026-06-15T21:52:30.832790"
   },
   {
     "sender": "Evaluator",
@@ -187,7 +214,7 @@
       "stage": "Evaluator"
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:39:16.811990"
+    "timestamp": "2026-06-15T21:52:30.832790"
   },
   {
     "sender": "Evaluator",
@@ -195,10 +222,10 @@
     "payload": {
       "status": "nudge_evaluation_done",
       "stage": "Evaluator",
-      "score": "1",
-      "approved": "false"
+      "score": 8,
+      "approved": true
     },
     "msg_type": "data",
-    "timestamp": "2026-05-29T20:39:26.389275"
+    "timestamp": "2026-06-15T21:52:31.145038"
   }
 ]

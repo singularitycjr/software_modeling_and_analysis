@@ -11,6 +11,7 @@ import json
 
 from mas.base_agent import BaseAgent
 from utils import load_prompt, call_llm
+from config import EFFECTIVENESS_DELTA_PP, STALE_DAYS as STALE_IMPROVEMENT_DAYS
 
 
 PROMPTS_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "prompts")
@@ -63,6 +64,12 @@ class GapDetectorAgent(BaseAgent):
     def _rule_based_analysis(self, student_index):
         topics = student_index["topics"]
         gaps = []
+        # Task 3: longitudinal context for the regression / stale-improvement / persistent rules.
+        memory_agent = self.read_memory("__memory_agent__")
+        delta = memory_agent.stm.delta if (memory_agent and memory_agent.stm) else {}
+        prev_index = memory_agent.ltm_data.get("last_student_index", {}) if memory_agent else {}
+        persistent_patterns = [p for p in (memory_agent.ltm_data.get("error_patterns", []) if memory_agent else [])
+                               if p.get("status") == "persistent"]
         for tag, stats in topics.items():
             flags = []
             if stats["total_exercises"] >= self.MIN_EXERCISES:
@@ -105,6 +112,37 @@ class GapDetectorAgent(BaseAgent):
                     "detail": f"Rated {stats['self_rated_understanding']}/5 but accuracy {stats['accuracy']:.0%}",
                     "severity": "high",
                 })
+            # --- Task 3 longitudinal rules (meaningful only when memory is active) ---
+            if delta and not delta.get("first_session"):
+                prev = prev_index.get(tag, {})
+                if prev:
+                    d_pp = (stats["accuracy"] - prev.get("accuracy", stats["accuracy"])) * 100
+                    if d_pp <= -EFFECTIVENESS_DELTA_PP:
+                        flags.append({
+                            "type": "regression",
+                            "detail": f"Accuracy dropped {d_pp:+.0f}pp since last session "
+                                      f"({prev.get('accuracy', 0):.0%} -> {stats['accuracy']:.0%})",
+                            "severity": "high",
+                        })
+                if (stats.get("days_since_last_activity") is not None
+                        and stats["days_since_last_activity"] >= STALE_IMPROVEMENT_DAYS
+                        and prev.get("accuracy", 1.0) < self.ACCURACY_THRESHOLD):
+                    flags.append({
+                        "type": "stale_improvement",
+                        "detail": f"Was weak ({prev.get('accuracy', 0):.0%}), untouched "
+                                  f"for {stats['days_since_last_activity']} days",
+                        "severity": "medium",
+                    })
+            for pat in persistent_patterns:
+                related = set(pat.get("related_topics") or [])
+                if tag in related or tag in pat.get("description", ""):
+                    flags.append({
+                        "type": "persistent_pattern",
+                        "detail": f"Recurring misconception ({pat.get('occurrence_count', 0)} sessions): "
+                                  f"{pat.get('description', '')[:60]}",
+                        "severity": "high",
+                    })
+                    break
             if flags:
                 gaps.append({"topic": tag, "flags": flags, "stats": stats})
         severity_order = {"high": 0, "medium": 1, "low": 2}
@@ -131,9 +169,15 @@ class GapDetectorAgent(BaseAgent):
                 lines.append(f"  - [{flag['severity']}] {flag['type']}: {flag['detail']}")
         patterns = self.read_memory("behavioral_patterns", [])
         if patterns:
-            lines.append("\n=== Behavioral Patterns ===")
+            lines.append("\n=== Behavioral Patterns (this session) ===")
             for p in patterns:
                 lines.append(f"  - [{p['severity']}] {p['pattern_type']}: {p['description']}")
+        # Task 3: cross-session error-pattern history + delta from LTM.
+        memory_agent = self.read_memory("__memory_agent__")
+        if memory_agent:
+            ctx = memory_agent.get_context_for("GapDetector")
+            if ctx:
+                lines.append("\n" + ctx)
         return "\n".join(lines)
 
     def run_with_feedback(self, evaluator_feedback):

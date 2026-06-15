@@ -1,0 +1,2787 @@
+{
+  "student_id": "STU_2023001",
+  "session": null,
+  "ltm_view": {
+    "schema_version": "1.0",
+    "student_id": "STU_2023001",
+    "first_seen": "2023-10-01T09:30:00+00:00",
+    "last_seen": "2023-10-22T20:00:00+00:00",
+    "total_sessions": 10,
+    "decay_lambda": 0.01,
+    "learning_style_inferred": "passive_reader",
+    "global_risk_level": "high",
+    "behavioral_tags": [
+      "cross_topic_confusion_prone"
+    ],
+    "nudge_effectiveness": {
+      "provocation": {
+        "sent": 60,
+        "acted_on": 8,
+        "unverified": 8,
+        "rate": 0.148
+      },
+      "practice": {
+        "sent": 60,
+        "acted_on": 8,
+        "unverified": 8,
+        "rate": 0.148
+      },
+      "reflection": {
+        "sent": 60,
+        "acted_on": 8,
+        "unverified": 8,
+        "rate": 0.148
+      }
+    },
+    "mastery_trajectory": {
+      "变量与基本类型": [
+        {
+          "session": "S_001",
+          "session_idx": 1,
+          "date": "2023-10-01T11:00:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_002",
+          "session_idx": 2,
+          "date": "2023-10-02T20:00:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_003",
+          "session_idx": 3,
+          "date": "2023-10-04T19:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        }
+      ],
+      "条件判断": [
+        {
+          "session": "S_001",
+          "session_idx": 1,
+          "date": "2023-10-01T11:00:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_002",
+          "session_idx": 2,
+          "date": "2023-10-02T20:00:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_003",
+          "session_idx": 3,
+          "date": "2023-10-04T19:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        }
+      ],
+      "For循环与range": [
+        {
+          "session": "S_002",
+          "session_idx": 2,
+          "date": "2023-10-02T20:00:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_003",
+          "session_idx": 3,
+          "date": "2023-10-04T19:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        }
+      ],
+      "列表与索引": [
+        {
+          "session": "S_002",
+          "session_idx": 2,
+          "date": "2023-10-02T20:00:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_003",
+          "session_idx": 3,
+          "date": "2023-10-04T19:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        }
+      ],
+      "列表推导式 (List Comprehension)": [
+        {
+          "session": "S_003",
+          "session_idx": 3,
+          "date": "2023-10-04T19:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "avoided_topic"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "avoided_topic"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        }
+      ],
+      "函数基础": [
+        {
+          "session": "S_003",
+          "session_idx": 3,
+          "date": "2023-10-04T19:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement",
+            "persistent_pattern"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "repeated_unresolved_error",
+            "persistent_pattern"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.6667,
+          "mastery_level": "developing",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.75,
+          "mastery_level": "proficient",
+          "flag_types": [
+            "repeated_unresolved_error",
+            "persistent_pattern"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "regression",
+            "persistent_pattern"
+          ],
+          "exercised": true
+        }
+      ],
+      "变量作用域 (Scope)": [
+        {
+          "session": "S_003",
+          "session_idx": 3,
+          "date": "2023-10-04T19:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "avoided_topic"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "avoided_topic"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        }
+      ],
+      "列表推导式": [
+        {
+          "session": "S_003",
+          "session_idx": 3,
+          "date": "2023-10-04T19:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        }
+      ],
+      "变量作用域": [
+        {
+          "session": "S_003",
+          "session_idx": 3,
+          "date": "2023-10-04T19:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.6667,
+          "mastery_level": "developing",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.75,
+          "mastery_level": "proficient",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "regression"
+          ],
+          "exercised": true
+        }
+      ],
+      "默认参数陷阱": [
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "low_self_rating"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "low_self_rating"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.6667,
+          "mastery_level": "developing",
+          "flag_types": [
+            "low_self_rating"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "regression"
+          ],
+          "exercised": true
+        }
+      ],
+      "字典 (Dictionary)": [
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "avoided_topic"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "avoided_topic"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        }
+      ],
+      "遍历字典": [
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        }
+      ],
+      "字典访问": [
+        {
+          "session": "S_004",
+          "session_idx": 4,
+          "date": "2023-10-06T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "high_hint_usage",
+            "stale_knowledge"
+          ],
+          "exercised": true
+        }
+      ],
+      "While循环": [
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        }
+      ],
+      "递归 (Recursion)": [
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "avoided_topic"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "low_self_rating",
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        }
+      ],
+      "字符串方法": [
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 1.0,
+          "mastery_level": "advanced",
+          "flag_types": [
+            "stale_knowledge"
+          ],
+          "exercised": true
+        }
+      ],
+      "一边遍历一边删除": [
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "avoided_topic"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        }
+      ],
+      "递归": [
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.5,
+          "mastery_level": "developing",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.6667,
+          "mastery_level": "developing",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.75,
+          "mastery_level": "proficient",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "regression"
+          ],
+          "exercised": true
+        }
+      ],
+      "列表操作": [
+        {
+          "session": "S_005",
+          "session_idx": 5,
+          "date": "2023-10-12T21:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_improvement"
+          ],
+          "exercised": true
+        }
+      ],
+      "Return vs Print": [
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "avoided_topic"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "avoided_topic",
+            "stale_improvement"
+          ],
+          "exercised": false
+        }
+      ],
+      "函数基础综合": [
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "repeated_unresolved_error",
+            "stale_improvement",
+            "persistent_pattern"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "repeated_unresolved_error",
+            "stale_improvement",
+            "persistent_pattern"
+          ],
+          "exercised": true
+        }
+      ],
+      "条件判断综合": [
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        }
+      ],
+      "For循环与range综合": [
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        }
+      ],
+      "变量作用域综合": [
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        }
+      ],
+      "默认参数陷阱综合": [
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        }
+      ],
+      "字典遍历综合": [
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        }
+      ],
+      "递归综合": [
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        }
+      ],
+      "列表操作综合": [
+        {
+          "session": "S_006",
+          "session_idx": 6,
+          "date": "2023-10-22T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        },
+        {
+          "session": "S_007",
+          "session_idx": 7,
+          "date": "2023-10-29T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_008",
+          "session_idx": 8,
+          "date": "2023-11-05T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "S_009",
+          "session_idx": 9,
+          "date": "2023-11-12T20:30:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [
+            "stale_knowledge",
+            "stale_improvement"
+          ],
+          "exercised": true
+        },
+        {
+          "session": "sess_20260615135229",
+          "session_idx": 10,
+          "date": "2023-10-22T20:00:00+00:00",
+          "accuracy": 0.0,
+          "mastery_level": "novice",
+          "flag_types": [],
+          "exercised": true
+        }
+      ]
+    },
+    "mastery_estimates": {
+      "变量与基本类型": {
+        "mastery": 0.8106,
+        "mastery_base": 1.0,
+        "mastery_level": "proficient",
+        "last_exercised_session": "S_001",
+        "last_exercised_date": "2023-10-01T11:00:00+00:00",
+        "days_since_last_activity": 21,
+        "regression_risk": false
+      },
+      "条件判断": {
+        "mastery": 0.4053,
+        "mastery_base": 0.5,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_001",
+        "last_exercised_date": "2023-10-01T11:00:00+00:00",
+        "days_since_last_activity": 21,
+        "regression_risk": false
+      },
+      "For循环与range": {
+        "mastery": 0.4094,
+        "mastery_base": 0.5,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_002",
+        "last_exercised_date": "2023-10-02T20:00:00+00:00",
+        "days_since_last_activity": 20,
+        "regression_risk": false
+      },
+      "列表与索引": {
+        "mastery": 0.8187,
+        "mastery_base": 1.0,
+        "mastery_level": "proficient",
+        "last_exercised_session": "S_002",
+        "last_exercised_date": "2023-10-02T20:00:00+00:00",
+        "days_since_last_activity": 20,
+        "regression_risk": false
+      },
+      "列表推导式 (List Comprehension)": {
+        "mastery": 0.0,
+        "mastery_base": 0,
+        "mastery_level": "novice",
+        "last_exercised_session": null,
+        "last_exercised_date": "2023-10-04T19:30:00+00:00",
+        "days_since_last_activity": 18,
+        "regression_risk": false
+      },
+      "函数基础": {
+        "mastery": 0.75,
+        "mastery_base": 0.75,
+        "mastery_level": "proficient",
+        "last_exercised_session": "S_009",
+        "last_exercised_date": "2023-11-12T20:30:00+00:00",
+        "days_since_last_activity": 18,
+        "regression_risk": false
+      },
+      "变量作用域 (Scope)": {
+        "mastery": 0.0,
+        "mastery_base": 0,
+        "mastery_level": "novice",
+        "last_exercised_session": null,
+        "last_exercised_date": "2023-10-04T19:30:00+00:00",
+        "days_since_last_activity": 18,
+        "regression_risk": false
+      },
+      "列表推导式": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_003",
+        "last_exercised_date": "2023-10-04T19:30:00+00:00",
+        "days_since_last_activity": 18,
+        "regression_risk": false
+      },
+      "变量作用域": {
+        "mastery": 0.75,
+        "mastery_base": 0.75,
+        "mastery_level": "proficient",
+        "last_exercised_session": "S_009",
+        "last_exercised_date": "2023-11-12T20:30:00+00:00",
+        "days_since_last_activity": 18,
+        "regression_risk": false
+      },
+      "默认参数陷阱": {
+        "mastery": 0.6667,
+        "mastery_base": 0.6667,
+        "mastery_level": "developing",
+        "last_exercised_session": "S_009",
+        "last_exercised_date": "2023-11-12T20:30:00+00:00",
+        "days_since_last_activity": 16,
+        "regression_risk": false
+      },
+      "字典 (Dictionary)": {
+        "mastery": 0.0,
+        "mastery_base": 0,
+        "mastery_level": "novice",
+        "last_exercised_session": null,
+        "last_exercised_date": "2023-10-06T20:30:00+00:00",
+        "days_since_last_activity": 16,
+        "regression_risk": false
+      },
+      "遍历字典": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_004",
+        "last_exercised_date": "2023-10-06T20:30:00+00:00",
+        "days_since_last_activity": 15,
+        "regression_risk": false
+      },
+      "字典访问": {
+        "mastery": 0.4304,
+        "mastery_base": 0.5,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_004",
+        "last_exercised_date": "2023-10-06T20:30:00+00:00",
+        "days_since_last_activity": 16,
+        "regression_risk": false
+      },
+      "While循环": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_005",
+        "last_exercised_date": "2023-10-12T21:00:00+00:00",
+        "days_since_last_activity": 13,
+        "regression_risk": false
+      },
+      "递归 (Recursion)": {
+        "mastery": 0.0,
+        "mastery_base": 0,
+        "mastery_level": "novice",
+        "last_exercised_session": null,
+        "last_exercised_date": "2023-10-12T21:00:00+00:00",
+        "days_since_last_activity": 13,
+        "regression_risk": false
+      },
+      "字符串方法": {
+        "mastery": 0.9139,
+        "mastery_base": 1.0,
+        "mastery_level": "advanced",
+        "last_exercised_session": "S_005",
+        "last_exercised_date": "2023-10-12T21:00:00+00:00",
+        "days_since_last_activity": 12,
+        "regression_risk": false
+      },
+      "一边遍历一边删除": {
+        "mastery": 0.0,
+        "mastery_base": 0,
+        "mastery_level": "novice",
+        "last_exercised_session": null,
+        "last_exercised_date": "2023-10-12T21:00:00+00:00",
+        "days_since_last_activity": 9,
+        "regression_risk": false
+      },
+      "递归": {
+        "mastery": 0.75,
+        "mastery_base": 0.75,
+        "mastery_level": "proficient",
+        "last_exercised_session": "S_009",
+        "last_exercised_date": "2023-11-12T20:30:00+00:00",
+        "days_since_last_activity": 13,
+        "regression_risk": false
+      },
+      "列表操作": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_005",
+        "last_exercised_date": "2023-10-12T21:00:00+00:00",
+        "days_since_last_activity": 9,
+        "regression_risk": false
+      },
+      "Return vs Print": {
+        "mastery": 0,
+        "mastery_base": 0,
+        "mastery_level": "novice",
+        "last_exercised_session": null,
+        "last_exercised_date": "2023-10-22T20:30:00+00:00",
+        "days_since_last_activity": 7,
+        "regression_risk": false
+      },
+      "函数基础综合": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_006",
+        "last_exercised_date": "2023-10-22T20:30:00+00:00",
+        "days_since_last_activity": 7,
+        "regression_risk": false
+      },
+      "条件判断综合": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_006",
+        "last_exercised_date": "2023-10-22T20:30:00+00:00",
+        "days_since_last_activity": 6,
+        "regression_risk": false
+      },
+      "For循环与range综合": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_006",
+        "last_exercised_date": "2023-10-22T20:30:00+00:00",
+        "days_since_last_activity": 6,
+        "regression_risk": false
+      },
+      "变量作用域综合": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_006",
+        "last_exercised_date": "2023-10-22T20:30:00+00:00",
+        "days_since_last_activity": 4,
+        "regression_risk": false
+      },
+      "默认参数陷阱综合": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_006",
+        "last_exercised_date": "2023-10-22T20:30:00+00:00",
+        "days_since_last_activity": 3,
+        "regression_risk": false
+      },
+      "字典遍历综合": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_006",
+        "last_exercised_date": "2023-10-22T20:30:00+00:00",
+        "days_since_last_activity": 2,
+        "regression_risk": false
+      },
+      "递归综合": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_006",
+        "last_exercised_date": "2023-10-22T20:30:00+00:00",
+        "days_since_last_activity": 1,
+        "regression_risk": false
+      },
+      "列表操作综合": {
+        "mastery": 0.0,
+        "mastery_base": 0.0,
+        "mastery_level": "novice",
+        "last_exercised_session": "S_006",
+        "last_exercised_date": "2023-10-22T20:30:00+00:00",
+        "days_since_last_activity": 0,
+        "regression_risk": false
+      }
+    },
+    "error_patterns": [
+      {
+        "pattern_id": "pat_001",
+        "type": "conceptual_confusion",
+        "description": "print/return confusion across: 函数基础",
+        "first_seen": "2023-10-04T19:30:00+00:00",
+        "last_seen": "2023-10-12T21:00:00+00:00",
+        "occurrence_count": 3,
+        "sessions": [
+          "S_003",
+          "S_004",
+          "S_005"
+        ],
+        "status": "resolved",
+        "related_topics": [
+          "函数基础"
+        ],
+        "root_cause": null,
+        "absent_streak": 5
+      },
+      {
+        "pattern_id": "pat_002",
+        "type": "cross_topic_error_pattern",
+        "description": "Error category '概念混淆 (Conceptual Confusion)' appears in 2 topics",
+        "first_seen": "2023-10-06T20:30:00+00:00",
+        "last_seen": "2023-10-12T21:00:00+00:00",
+        "occurrence_count": 2,
+        "sessions": [
+          "S_004",
+          "S_005"
+        ],
+        "status": "resolved",
+        "related_topics": [],
+        "root_cause": null,
+        "absent_streak": 5
+      },
+      {
+        "pattern_id": "pat_003",
+        "type": "cross_topic_error_pattern",
+        "description": "Error category '逻辑错误 (Logic Error)' appears in 2 topics",
+        "first_seen": "2023-10-12T21:00:00+00:00",
+        "last_seen": "2023-10-22T20:00:00+00:00",
+        "occurrence_count": 6,
+        "sessions": [
+          "S_005",
+          "S_006",
+          "S_007",
+          "S_008",
+          "S_009",
+          "sess_20260615135229"
+        ],
+        "status": "persistent",
+        "related_topics": [],
+        "root_cause": null,
+        "absent_streak": 0
+      },
+      {
+        "pattern_id": "pat_004",
+        "type": "cross_topic_error_pattern",
+        "description": "Error category '概念混淆 (Conceptual Confusion)' appears in 3 topics",
+        "first_seen": "2023-10-22T20:30:00+00:00",
+        "last_seen": "2023-10-22T20:00:00+00:00",
+        "occurrence_count": 5,
+        "sessions": [
+          "S_006",
+          "S_007",
+          "S_008",
+          "S_009",
+          "sess_20260615135229"
+        ],
+        "status": "persistent",
+        "related_topics": [],
+        "root_cause": null,
+        "absent_streak": 0
+      },
+      {
+        "pattern_id": "pat_005",
+        "type": "conceptual_confusion",
+        "description": "print/return confusion across: 函数基础, 函数基础综合",
+        "first_seen": "2023-10-22T20:30:00+00:00",
+        "last_seen": "2023-10-22T20:00:00+00:00",
+        "occurrence_count": 5,
+        "sessions": [
+          "S_006",
+          "S_007",
+          "S_008",
+          "S_009",
+          "sess_20260615135229"
+        ],
+        "status": "persistent",
+        "related_topics": [
+          "函数基础",
+          "函数基础综合"
+        ],
+        "root_cause": null,
+        "absent_streak": 0
+      }
+    ],
+    "session_index": [
+      {
+        "session": "S_001",
+        "session_idx": 1,
+        "date": "2023-10-01T11:00:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.75,
+        "topics_improved": 0,
+        "topics_regressed": 0,
+        "improved_topics": [],
+        "regressed_topics": [],
+        "resolved_errors": [],
+        "new_errors": []
+      },
+      {
+        "session": "S_002",
+        "session_idx": 2,
+        "date": "2023-10-02T20:00:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.75,
+        "topics_improved": 0,
+        "topics_regressed": 0,
+        "improved_topics": [],
+        "regressed_topics": [],
+        "resolved_errors": [],
+        "new_errors": []
+      },
+      {
+        "session": "S_003",
+        "session_idx": 3,
+        "date": "2023-10-04T19:30:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.3333,
+        "topics_improved": 0,
+        "topics_regressed": 0,
+        "improved_topics": [],
+        "regressed_topics": [],
+        "resolved_errors": [],
+        "new_errors": []
+      },
+      {
+        "session": "S_004",
+        "session_idx": 4,
+        "date": "2023-10-06T20:30:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.2692,
+        "topics_improved": 0,
+        "topics_regressed": 0,
+        "improved_topics": [],
+        "regressed_topics": [],
+        "resolved_errors": [],
+        "new_errors": []
+      },
+      {
+        "session": "S_005",
+        "session_idx": 5,
+        "date": "2023-10-12T21:00:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.2368,
+        "topics_improved": 0,
+        "topics_regressed": 0,
+        "improved_topics": [],
+        "regressed_topics": [],
+        "resolved_errors": [],
+        "new_errors": []
+      },
+      {
+        "session": "S_006",
+        "session_idx": 6,
+        "date": "2023-10-22T20:30:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.1607,
+        "topics_improved": 0,
+        "topics_regressed": 0,
+        "improved_topics": [],
+        "regressed_topics": [],
+        "resolved_errors": [],
+        "new_errors": []
+      },
+      {
+        "session": "S_007",
+        "session_idx": 7,
+        "date": "2023-10-29T20:30:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.2321,
+        "topics_improved": 4,
+        "topics_regressed": 0,
+        "improved_topics": [
+          "函数基础",
+          "默认参数陷阱",
+          "变量作用域",
+          "递归"
+        ],
+        "regressed_topics": [],
+        "resolved_errors": [],
+        "new_errors": []
+      },
+      {
+        "session": "S_008",
+        "session_idx": 8,
+        "date": "2023-11-05T20:30:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.25,
+        "topics_improved": 3,
+        "topics_regressed": 0,
+        "improved_topics": [
+          "函数基础",
+          "递归",
+          "变量作用域"
+        ],
+        "regressed_topics": [],
+        "resolved_errors": [],
+        "new_errors": []
+      },
+      {
+        "session": "S_009",
+        "session_idx": 9,
+        "date": "2023-11-12T20:30:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.2649,
+        "topics_improved": 1,
+        "topics_regressed": 0,
+        "improved_topics": [
+          "默认参数陷阱"
+        ],
+        "regressed_topics": [],
+        "resolved_errors": [],
+        "new_errors": []
+      },
+      {
+        "session": "sess_20260615135229",
+        "session_idx": 10,
+        "date": "2023-10-22T20:00:00+00:00",
+        "gaps_found": 6,
+        "nudges_sent": 6,
+        "avg_accuracy": 0.1607,
+        "topics_improved": 0,
+        "topics_regressed": 4,
+        "improved_topics": [],
+        "regressed_topics": [
+          "函数基础",
+          "默认参数陷阱",
+          "变量作用域",
+          "递归"
+        ],
+        "resolved_errors": [],
+        "new_errors": []
+      }
+    ]
+  },
+  "latest_session_index": {
+    "session": "sess_20260615135229",
+    "session_idx": 10,
+    "date": "2023-10-22T20:00:00+00:00",
+    "gaps_found": 6,
+    "nudges_sent": 6,
+    "avg_accuracy": 0.1607,
+    "topics_improved": 0,
+    "topics_regressed": 4,
+    "improved_topics": [],
+    "regressed_topics": [
+      "函数基础",
+      "默认参数陷阱",
+      "变量作用域",
+      "递归"
+    ],
+    "resolved_errors": [],
+    "new_errors": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_note": "SYNTHETIC follow-up trace (Task 3 demonstration only). Represents the student re-practicing previously-failed, nudged topics over the following three weeks and improving. Appended to the real trace by session_replay.py so the longitudinal memory can exhibit improvement, nudge-effectiveness crediting, and error-pattern resolution that the original single-session-clustered data cannot.",
+  "student_profile": {
+    "student_id": "STU_2023001",
+    "subject": "Python编程与基础算法",
+    "timezone": "Asia/Shanghai",
+    "learning_style": "passive_reader"
+  },
+  "learning_trace": {
+    "notes": [
+      {"note_id": "N_FOLLOWUP_1", "timestamp": "2023-10-29T19:20:00Z", "topic_tag": "函数基础", "content": "复习了return：函数用return把结果交给调用者，print只是显示到屏幕。之前一直搞混。", "is_code_snippet_included": true, "self_rated_understanding": 4},
+      {"note_id": "N_FOLLOWUP_2", "timestamp": "2023-11-05T19:20:00Z", "topic_tag": "递归", "content": "递归一定要先写基线条件（什么时候停），再写递归条件。", "is_code_snippet_included": true, "self_rated_understanding": 4},
+      {"note_id": "N_FOLLOWUP_3", "timestamp": "2023-11-12T19:20:00Z", "topic_tag": "变量作用域", "content": "函数内要改全局变量必须用global声明，否则Python会当成局部变量。", "is_code_snippet_included": true, "self_rated_understanding": 4}
+    ],
+    "exercise_logs": [
+      {"exercise_id": "EX_F01", "timestamp": "2023-10-29T19:30:00Z", "topic_tag": "函数基础", "difficulty_level": "Easy", "question_text": "写一个add(a,b)函数，用return返回a+b的和。", "student_answer": "def add(a,b):\n    return a+b", "correct_answer": "def add(a,b):\n    return a+b", "is_correct": true, "time_spent_seconds": 45, "hint_used": false},
+      {"exercise_id": "EX_F02", "timestamp": "2023-10-29T19:40:00Z", "topic_tag": "变量作用域", "difficulty_level": "Medium", "question_text": "在函数内用global声明修改全局变量count。", "student_answer": "count=0\ndef inc():\n    global count\n    count+=1", "correct_answer": "count=0\ndef inc():\n    global count\n    count+=1", "is_correct": true, "time_spent_seconds": 60, "hint_used": false},
+      {"exercise_id": "EX_F03", "timestamp": "2023-10-29T19:50:00Z", "topic_tag": "递归", "difficulty_level": "Medium", "question_text": "写一个带基线条件的阶乘递归函数。", "student_answer": "def fact(n):\n    if n<=1:\n        return 1\n    return n*fact(n-1)", "correct_answer": "def fact(n):\n    if n<=1:\n        return 1\n    return n*fact(n-1)", "is_correct": true, "time_spent_seconds": 90, "hint_used": false},
+      {"exercise_id": "EX_F04", "timestamp": "2023-10-29T20:00:00Z", "topic_tag": "默认参数陷阱", "difficulty_level": "Hard", "question_text": "用None作为默认参数避免可变默认值陷阱。", "student_answer": "def f(a, b=None):\n    if b is None:\n        b=[]\n    b.append(a)\n    return b", "correct_answer": "def f(a, b=None):\n    if b is None:\n        b=[]\n    b.append(a)\n    return b", "is_correct": true, "time_spent_seconds": 110, "hint_used": false},
+
+      {"exercise_id": "EX_F05", "timestamp": "2023-11-05T19:30:00Z", "topic_tag": "函数基础", "difficulty_level": "Medium", "question_text": "写函数square(x)返回x的平方，并用变量接收返回值。", "student_answer": "def square(x):\n    return x*x\nr = square(5)", "correct_answer": "def square(x):\n    return x*x\nr = square(5)", "is_correct": true, "time_spent_seconds": 50, "hint_used": false},
+      {"exercise_id": "EX_F06", "timestamp": "2023-11-05T19:45:00Z", "topic_tag": "变量作用域", "difficulty_level": "Medium", "question_text": "解释并修复：函数内未声明global导致UnboundLocalError。", "student_answer": "x=10\ndef setx():\n    global x\n    x=20", "correct_answer": "x=10\ndef setx():\n    global x\n    x=20", "is_correct": true, "time_spent_seconds": 70, "hint_used": false},
+      {"exercise_id": "EX_F07", "timestamp": "2023-11-05T19:55:00Z", "topic_tag": "递归", "difficulty_level": "Medium", "question_text": "写一个递归求斐波那契数列第n项的函数（含基线条件）。", "student_answer": "def fib(n):\n    if n<2:\n        return n\n    return fib(n-1)+fib(n-2)", "correct_answer": "def fib(n):\n    if n<2:\n        return n\n    return fib(n-1)+fib(n-2)", "is_correct": true, "time_spent_seconds": 120, "hint_used": false},
+
+      {"exercise_id": "EX_F08", "timestamp": "2023-11-12T19:30:00Z", "topic_tag": "函数基础", "difficulty_level": "Easy", "question_text": "区分print与return：写一个函数返回两个数的较大值，不使用print。", "student_answer": "def bigger(a,b):\n    return a if a>b else b", "correct_answer": "def bigger(a,b):\n    return a if a>b else b", "is_correct": true, "time_spent_seconds": 40, "hint_used": false},
+      {"exercise_id": "EX_F09", "timestamp": "2023-11-12T19:42:00Z", "topic_tag": "变量作用域", "difficulty_level": "Hard", "question_text": "在嵌套函数中用nonlocal修改外层函数的变量。", "student_answer": "def outer():\n    c=0\n    def inner():\n        nonlocal c\n        c+=1\n    inner()\n    return c", "correct_answer": "def outer():\n    c=0\n    def inner():\n        nonlocal c\n        c+=1\n    inner()\n    return c", "is_correct": true, "time_spent_seconds": 100, "hint_used": false},
+      {"exercise_id": "EX_F10", "timestamp": "2023-11-12T19:55:00Z", "topic_tag": "默认参数陷阱", "difficulty_level": "Hard", "question_text": "解释连续调用f(1),f(2)时默认参数列表为何会累积，并给出正确写法。", "student_answer": "默认参数在def执行时求值一次，多次调用共享同一对象。正确写法：def f(a,b=None): b=b or []", "correct_answer": "默认参数在def执行时求值一次，多次调用共享同一对象。改用None做默认值并在函数内初始化。", "is_correct": true, "time_spent_seconds": 130, "hint_used": false},
+      {"exercise_id": "EX_F11", "timestamp": "2023-11-12T20:05:00Z", "topic_tag": "递归", "difficulty_level": "Hard", "question_text": "写一个递归函数求列表元素之和（含基线条件：空列表返回0）。", "student_answer": "def s(lst):\n    if not lst:\n        return 0\n    return lst[0]+s(lst[1:])", "correct_answer": "def s(lst):\n    if not lst:\n        return 0\n    return lst[0]+s(lst[1:])", "is_correct": true, "time_spent_seconds": 110, "hint_used": false}
+    ],
+    "error_history": [],
+    "session_timestamps": [
+      {"session_id": "S_007", "login_time": "2023-10-29T19:00:00Z", "logout_time": "2023-10-29T20:30:00Z", "active_duration_minutes": 90, "primary_activity": "exercises"},
+      {"session_id": "S_008", "login_time": "2023-11-05T19:00:00Z", "logout_time": "2023-11-05T20:30:00Z", "active_duration_minutes": 90, "primary_activity": "exercises"},
+      {"session_id": "S_009", "login_time": "2023-11-12T19:00:00Z", "logout_time": "2023-11-12T20:30:00Z", "active_duration_minutes": 90, "primary_activity": "exercises"}
+    ]
+  }
+}

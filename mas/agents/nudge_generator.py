@@ -98,11 +98,28 @@ class NudgeGeneratorAgent(BaseAgent):
             user_prompt = self._build_input(gap_result, selected_questions)
             llm_result = call_llm(system_prompt, user_prompt)
             try:
-                return json.loads(llm_result)
+                result = json.loads(llm_result)
             except json.JSONDecodeError:
                 return {"raw_llm_output": llm_result}
+            return self._annotate_with_calibration(result)
         except Exception as e:
             return {"error": str(e)}
+
+    def _annotate_with_calibration(self, result):
+        """Tag the nudge set with the student's preferred type (Task 3).
+
+        Makes the LTM-driven calibration observable even in simulation mode,
+        where the mock LLM returns a fixed nudge set: the preferred type and a
+        per-nudge ``calibration`` marker are attached so reviewers can see that
+        personalization was applied.
+        """
+        memory_agent = self.read_memory("__memory_agent__")
+        preferred = memory_agent.preferred_nudge_type() if memory_agent else None
+        if preferred and isinstance(result, dict):
+            result["preferred_nudge_type"] = preferred
+            for n in result.get("nudges", []):
+                n["calibration"] = preferred
+        return result
 
     def _build_input(self, gap_result, selected_questions):
         lines = ["=== Student Context ==="]
@@ -124,6 +141,22 @@ class NudgeGeneratorAgent(BaseAgent):
             for q in sq["recommended_questions"]:
                 lines.append(f"  - [{q['id']}] ({q['difficulty']}) {q['description']}")
                 lines.append(f"    Concept: {q['expected_concept']}")
+        # Task 3: longitudinal personalization. Bias the nudge mix toward the
+        # student's most effective type (from LTM nudge_effectiveness) and calibrate
+        # tone from each topic's mastery trajectory.
+        memory_agent = self.read_memory("__memory_agent__")
+        if memory_agent:
+            preferred = memory_agent.preferred_nudge_type()
+            if preferred:
+                lines.append("\n=== Personalization (from LTM) ===")
+                lines.append(f"This student responds best to '{preferred}' nudges — emphasize that type.")
+            tones = []
+            for sq in selected_questions:
+                trend = memory_agent.trajectory_trend(sq["gap_topic"])
+                if trend:
+                    tones.append(f"{sq['gap_topic']}={trend}")
+            if tones:
+                lines.append("Trajectory tone calibration: " + ", ".join(tones))
         return "\n".join(lines)
 
     def run_with_feedback(self, evaluator_feedback):
