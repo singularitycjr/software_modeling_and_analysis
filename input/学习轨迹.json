@@ -1,0 +1,591 @@
+{
+  "student_profile": {
+    "student_id": "STU_2023001",
+    "subject": "Python编程与基础算法",
+    "timezone": "Asia/Shanghai",
+    "learning_style": "passive_reader"
+  },
+  "learning_trace": {
+    "notes": [
+      {
+        "note_id": "N_001",
+        "timestamp": "2023-10-01T09:35:00Z",
+        "topic_tag": "变量与基本类型",
+        "content": "Python不需要声明变量类型。int是整数，float是浮点数，str是字符串。字符串可以用单引号或双引号。",
+        "is_code_snippet_included": false,
+        "self_rated_understanding": 5
+      },
+      {
+        "note_id": "N_002",
+        "timestamp": "2023-10-01T10:10:00Z",
+        "topic_tag": "条件判断",
+        "content": "if...elif...else 结构。注意别忘了写冒号，缩进必须统一，通常是4个空格。",
+        "is_code_snippet_included": true,
+        "self_rated_understanding": 4
+      },
+      {
+        "note_id": "N_003",
+        "timestamp": "2023-10-02T19:05:00Z",
+        "topic_tag": "For循环与range",
+        "content": "for i in range(start, stop): 会从start开始，到stop结束。可以用来遍历数字。",
+        "is_code_snippet_included": false,
+        "self_rated_understanding": 3
+      },
+      {
+        "note_id": "N_004",
+        "timestamp": "2023-10-02T19:40:00Z",
+        "topic_tag": "列表与索引",
+        "content": "列表用方括号[]。索引从0开始，负数索引从-1开始代表最后一个元素。",
+        "is_code_snippet_included": true,
+        "self_rated_understanding": 5
+      },
+      {
+        "note_id": "N_005",
+        "timestamp": "2023-10-03T20:15:00Z",
+        "topic_tag": "列表推导式 (List Comprehension)",
+        "content": "语法：[expression for item in iterable if condition]。比普通循环快，代码更短。",
+        "is_code_snippet_included": true,
+        "self_rated_understanding": 4
+      },
+      {
+        "note_id": "N_006",
+        "timestamp": "2023-10-04T18:20:00Z",
+        "topic_tag": "函数基础",
+        "content": "def 定义函数。可以有返回值return，也可以没有。没有return默认返回None。",
+        "is_code_snippet_included": false,
+        "self_rated_understanding": 4
+      },
+      {
+        "note_id": "N_007",
+        "timestamp": "2023-10-04T19:00:00Z",
+        "topic_tag": "变量作用域 (Scope)",
+        "content": "函数内部的变量是局部变量，外部的是全局变量。内部不能直接修改外部的值，除非用global关键字。",
+        "is_code_snippet_included": true,
+        "self_rated_understanding": 2
+      },
+      {
+        "note_id": "N_008",
+        "timestamp": "2023-10-05T20:30:00Z",
+        "topic_tag": "默认参数陷阱",
+        "content": "老师说函数的默认参数千万不能用可变对象（比如空列表[]），要用None。但我不太懂为什么。",
+        "is_code_snippet_included": false,
+        "self_rated_understanding": 1
+      },
+      {
+        "note_id": "N_009",
+        "timestamp": "2023-10-06T19:10:00Z",
+        "topic_tag": "字典 (Dictionary)",
+        "content": "键值对存储，用大括号{}。键必须是不可变的（比如字符串、数字），值可以是任何东西。",
+        "is_code_snippet_included": true,
+        "self_rated_understanding": 4
+      },
+      {
+        "note_id": "N_010",
+        "timestamp": "2023-10-06T19:45:00Z",
+        "topic_tag": "遍历字典",
+        "content": "for k in dict: 遍历的是键。如果想遍历值，用dict.values()。如果都要，用dict.items()。",
+        "is_code_snippet_included": true,
+        "self_rated_understanding": 4
+      },
+      {
+        "note_id": "N_011",
+        "timestamp": "2023-10-08T20:00:00Z",
+        "topic_tag": "While循环",
+        "content": "只要条件为真就会一直执行。一定要记得在循环里面更新条件，不然会死循环！",
+        "is_code_snippet_included": false,
+        "self_rated_understanding": 5
+      },
+      {
+        "note_id": "N_012",
+        "timestamp": "2023-10-09T18:30:00Z",
+        "topic_tag": "递归 (Recursion)",
+        "content": "函数自己调用自己。必须要有两个部分：基线条件（什么时候停）和递归条件。",
+        "is_code_snippet_included": true,
+        "self_rated_understanding": 2
+      },
+      {
+        "note_id": "N_013",
+        "timestamp": "2023-10-10T19:20:00Z",
+        "topic_tag": "字符串方法",
+        "content": ".split()按空格分割成列表，.join()把列表连成字符串，.strip()去两边空格。",
+        "is_code_snippet_included": true,
+        "self_rated_understanding": 5
+      },
+      {
+        "note_id": "N_014",
+        "timestamp": "2023-10-12T20:10:00Z",
+        "topic_tag": "一边遍历一边删除",
+        "content": "绝对不要在用for循环遍历列表的时候去remove元素，会导致跳过某些元素或者报错！",
+        "is_code_snippet_included": false,
+        "self_rated_understanding": 3
+      },
+      {
+        "note_id": "N_015",
+        "timestamp": "2023-10-15T19:00:00Z",
+        "topic_tag": "Return vs Print",
+        "content": "print只是把结果显示在屏幕上，return才是把结果交回给调用者。初学者经常搞混。",
+        "is_code_snippet_included": false,
+        "self_rated_understanding": 4
+      }
+    ],
+
+    "exercise_logs": [
+      {
+        "exercise_id": "EX_001",
+        "timestamp": "2023-10-01T09:50:00Z",
+        "topic_tag": "变量与基本类型",
+        "difficulty_level": "Easy",
+        "question_text": "将数字 5 赋值给变量 a，将字符串 'hello' 赋值给变量 b。",
+        "student_answer": "a = 5\nb = 'hello'",
+        "correct_answer": "a = 5\nb = 'hello'",
+        "is_correct": true,
+        "time_spent_seconds": 30,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_002",
+        "timestamp": "2023-10-01T10:30:00Z",
+        "topic_tag": "条件判断",
+        "difficulty_level": "Easy",
+        "question_text": "写一个判断，如果 x 大于 10，打印 'big'，否则打印 'small'。",
+        "student_answer": "if x > 10:\nprint('big')\nelse:\nprint('small')",
+        "correct_answer": "if x > 10:\n    print('big')\nelse:\n    print('small')",
+        "is_correct": false,
+        "time_spent_seconds": 45,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_003",
+        "timestamp": "2023-10-01T10:35:00Z",
+        "topic_tag": "条件判断",
+        "difficulty_level": "Easy",
+        "question_text": "修复缩进错误。",
+        "student_answer": "if x > 10:\n    print('big')\nelse:\n    print('small')",
+        "correct_answer": "if x > 10:\n    print('big')\nelse:\n    print('small')",
+        "is_correct": true,
+        "time_spent_seconds": 20,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_004",
+        "timestamp": "2023-10-02T19:20:00Z",
+        "topic_tag": "For循环与range",
+        "difficulty_level": "Medium",
+        "question_text": "使用for循环和range，将1到10（包含10）打印出来。",
+        "student_answer": "for i in range(1, 10):\n    print(i)",
+        "correct_answer": "for i in range(1, 11):\n    print(i)",
+        "is_correct": false,
+        "time_spent_seconds": 60,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_005",
+        "timestamp": "2023-10-02T19:25:00Z",
+        "topic_tag": "For循环与range",
+        "difficulty_level": "Medium",
+        "question_text": "再试一次，打印 1 到 10（包含10）。",
+        "student_answer": "for i in range(1, 11):\n    print(i)",
+        "correct_answer": "for i in range(1, 11):\n    print(i)",
+        "is_correct": true,
+        "time_spent_seconds": 15,
+        "hint_used": true
+      },
+      {
+        "exercise_id": "EX_006",
+        "timestamp": "2023-10-02T19:50:00Z",
+        "topic_tag": "列表与索引",
+        "difficulty_level": "Easy",
+        "question_text": "获取列表 `my_list = [10, 20, 30, 40]` 的最后一个元素。",
+        "student_answer": "my_list[-1]",
+        "correct_answer": "my_list[-1]",
+        "is_correct": true,
+        "time_spent_seconds": 25,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_007",
+        "timestamp": "2023-10-03T20:30:00Z",
+        "topic_tag": "列表推导式",
+        "difficulty_level": "Medium",
+        "question_text": "编写一个函数 `get_evens(lst)`，使用列表推导式返回列表中的偶数。",
+        "student_answer": "def get_evens(lst):\n    return [x for x in lst if x % 2 == 1]",
+        "correct_answer": "def get_evens(lst):\n    return [x for x in lst if x % 2 == 0]",
+        "is_correct": false,
+        "time_spent_seconds": 120,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_008",
+        "timestamp": "2023-10-04T18:40:00Z",
+        "topic_tag": "函数基础",
+        "difficulty_level": "Medium",
+        "question_text": "写一个函数 `add(a, b)` 返回两数之和。",
+        "student_answer": "def add(a, b):\n    print(a + b)",
+        "correct_answer": "def add(a, b):\n    return a + b",
+        "is_correct": false,
+        "time_spent_seconds": 90,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_009",
+        "timestamp": "2023-10-04T19:20:00Z",
+        "topic_tag": "变量作用域",
+        "difficulty_level": "Hard",
+        "question_text": "在函数 `increment()` 内让全局变量 `count` 增加 1。",
+        "student_answer": "count = 0\ndef increment():\n    count = count + 1",
+        "correct_answer": "count = 0\ndef increment():\n    global count\n    count = count + 1",
+        "is_correct": false,
+        "time_spent_seconds": 180,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_010",
+        "timestamp": "2023-10-05T20:45:00Z",
+        "topic_tag": "默认参数陷阱",
+        "difficulty_level": "Hard",
+        "question_text": "创建一个函数 `append_to_list(val, my_list=[])`，将 val 加入列表并返回。",
+        "student_answer": "def append_to_list(val, my_list=[]):\n    my_list.append(val)\n    return my_list",
+        "correct_answer": "def append_to_list(val, my_list=None):\n    if my_list is None:\n        my_list = []\n    my_list.append(val)\n    return my_list",
+        "is_correct": false,
+        "time_spent_seconds": 60,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_011",
+        "timestamp": "2023-10-06T19:25:00Z",
+        "topic_tag": "字典访问",
+        "difficulty_level": "Medium",
+        "question_text": "已知字典 `d = {'a': 1}`，安全地获取键 'b' 的值，如果不存在返回 0。",
+        "student_answer": "return d['b']",
+        "correct_answer": "return d.get('b', 0)",
+        "is_correct": false,
+        "time_spent_seconds": 50,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_012",
+        "timestamp": "2023-10-06T19:30:00Z",
+        "topic_tag": "字典访问",
+        "difficulty_level": "Medium",
+        "question_text": "再试一次，安全地获取键 'b' 的值。",
+        "student_answer": "return d.get('b', 0)",
+        "correct_answer": "return d.get('b', 0)",
+        "is_correct": true,
+        "time_spent_seconds": 30,
+        "hint_used": true
+      },
+      {
+        "exercise_id": "EX_013",
+        "timestamp": "2023-10-06T20:00:00Z",
+        "topic_tag": "遍历字典",
+        "difficulty_level": "Medium",
+        "question_text": "遍历字典 `d`，打印所有的值。",
+        "student_answer": "for k in d:\n    print(k)",
+        "correct_answer": "for v in d.values():\n    print(v)",
+        "is_correct": false,
+        "time_spent_seconds": 40,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_014",
+        "timestamp": "2023-10-08T20:15:00Z",
+        "topic_tag": "While循环",
+        "difficulty_level": "Medium",
+        "question_text": "写一个while循环，从5倒数到1并打印。",
+        "student_answer": "n = 5\nwhile n > 0:\n    print(n)",
+        "correct_answer": "n = 5\nwhile n > 0:\n    print(n)\n    n -= 1",
+        "is_correct": false,
+        "time_spent_seconds": 150,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_015",
+        "timestamp": "2023-10-09T18:50:00Z",
+        "topic_tag": "递归",
+        "difficulty_level": "Hard",
+        "question_text": "编写递归函数 `factorial(n)` 计算阶乘。",
+        "student_answer": "def factorial(n):\n    return n * factorial(n-1)",
+        "correct_answer": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n-1)",
+        "is_correct": false,
+        "time_spent_seconds": 210,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_016",
+        "timestamp": "2023-10-10T19:40:00Z",
+        "topic_tag": "字符串方法",
+        "difficulty_level": "Easy",
+        "question_text": "把字符串 'apple,banana,orange' 按逗号分割成列表。",
+        "student_answer": "s.split(',')",
+        "correct_answer": "s.split(',')",
+        "is_correct": true,
+        "time_spent_seconds": 25,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_017",
+        "timestamp": "2023-10-12T20:30:00Z",
+        "topic_tag": "列表操作",
+        "difficulty_level": "Hard",
+        "question_text": "删除列表 `nums = [1, 2, 2, 3]` 中所有的 2。",
+        "student_answer": "for n in nums:\n    if n == 2:\n        nums.remove(n)",
+        "correct_answer": "nums = [n for n in nums if n != 2]",
+        "is_correct": false,
+        "time_spent_seconds": 180,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_018",
+        "timestamp": "2023-10-15T19:20:00Z",
+        "topic_tag": "函数基础综合",
+        "difficulty_level": "Medium",
+        "question_text": "编写函数 `multiply(a, b)` 并返回结果。",
+        "student_answer": "def multiply(a, b):\n    print(a * b)",
+        "correct_answer": "def multiply(a, b):\n    return a * b",
+        "is_correct": false,
+        "time_spent_seconds": 45,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_019",
+        "timestamp": "2023-10-16T19:00:00Z",
+        "topic_tag": "条件判断综合",
+        "difficulty_level": "Medium",
+        "question_text": "判断一个数是否是正偶数。",
+        "student_answer": "if n > 0 and n % 2 == 1:\n    return True",
+        "correct_answer": "if n > 0 and n % 2 == 0:\n    return True",
+        "is_correct": false,
+        "time_spent_seconds": 60,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_020",
+        "timestamp": "2023-10-16T19:10:00Z",
+        "topic_tag": "For循环与range综合",
+        "difficulty_level": "Medium",
+        "question_text": "生成0到4的列表。",
+        "student_answer": "list(range(0, 4))",
+        "correct_answer": "list(range(0, 5))",
+        "is_correct": false,
+        "time_spent_seconds": 30,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_021",
+        "timestamp": "2023-10-18T20:00:00Z",
+        "topic_tag": "变量作用域综合",
+        "difficulty_level": "Hard",
+        "question_text": "修改全局字符串 `name`。",
+        "student_answer": "def change_name():\n    name = 'Alice'",
+        "correct_answer": "def change_name():\n    global name\n    name = 'Alice'",
+        "is_correct": false,
+        "time_spent_seconds": 90,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_022",
+        "timestamp": "2023-10-18T20:15:00Z",
+        "topic_tag": "默认参数陷阱综合",
+        "difficulty_level": "Hard",
+        "question_text": "再写一次安全的 append_to_list。",
+        "student_answer": "def append_to_list(val, my_list=[]):\n    my_list.append(val)\n    return my_list",
+        "correct_answer": "def append_to_list(val, my_list=None):\n    if my_list is None: my_list = []\n    ...",
+        "is_correct": false,
+        "time_spent_seconds": 40,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_023",
+        "timestamp": "2023-10-20T19:30:00Z",
+        "topic_tag": "字典遍历综合",
+        "difficulty_level": "Medium",
+        "question_text": "打印字典所有的值。",
+        "student_answer": "for v in d:\n    print(v)",
+        "correct_answer": "for v in d.values():\n    print(v)",
+        "is_correct": false,
+        "time_spent_seconds": 30,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_024",
+        "timestamp": "2023-10-21T18:00:00Z",
+        "topic_tag": "递归综合",
+        "difficulty_level": "Hard",
+        "question_text": "递归求和列表。",
+        "student_answer": "def sum_lst(l):\n    return l[0] + sum_lst(l[1:])",
+        "correct_answer": "def sum_lst(l):\n    if not l: return 0\n    return l[0] + sum_lst(l[1:])",
+        "is_correct": false,
+        "time_spent_seconds": 120,
+        "hint_used": false
+      },
+      {
+        "exercise_id": "EX_025",
+        "timestamp": "2023-10-22T20:00:00Z",
+        "topic_tag": "列表操作综合",
+        "difficulty_level": "Hard",
+        "question_text": "过滤列表中的负数。",
+        "student_answer": "for n in lst:\n    if n < 0:\n        lst.remove(n)",
+        "correct_answer": "lst = [n for n in lst if n >= 0]",
+        "is_correct": false,
+        "time_spent_seconds": 100,
+        "hint_used": false
+      }
+    ],
+
+    "error_history": [
+      {
+        "error_id": "ERR_001",
+        "linked_exercise_id": "EX_002",
+        "timestamp": "2023-10-01T10:30:05Z",
+        "error_category": "语法错误 (Syntax Error)",
+        "specific_issue": "If语句块内部缺少缩进 (IndentationError)。",
+        "review_status": "resolved",
+        "repeated_mistake_count": 1
+      },
+      {
+        "error_id": "ERR_002",
+        "linked_exercise_id": "EX_004",
+        "timestamp": "2023-10-02T19:20:05Z",
+        "error_category": "边界错误 (Off-by-one Error)",
+        "specific_issue": "对 range() 的右开区间属性理解不到位，range(1, 10) 会在 9 停止。",
+        "review_status": "resolved",
+        "repeated_mistake_count": 1
+      },
+      {
+        "error_id": "ERR_003",
+        "linked_exercise_id": "EX_007",
+        "timestamp": "2023-10-03T20:30:05Z",
+        "error_category": "逻辑错误 (Logic Error)",
+        "specific_issue": "求余运算符 '%' 理解偏差：偶数应为 '% 2 == 0'，写成了 '% 2 == 1'。",
+        "review_status": "unresolved",
+        "repeated_mistake_count": 2
+      },
+      {
+        "error_id": "ERR_004",
+        "linked_exercise_id": "EX_008",
+        "timestamp": "2023-10-04T18:40:05Z",
+        "error_category": "概念混淆 (Conceptual Confusion)",
+        "specific_issue": "混淆了 print (输出到终端) 和 return (函数返回值)。",
+        "review_status": "unresolved",
+        "repeated_mistake_count": 2
+      },
+      {
+        "error_id": "ERR_005",
+        "linked_exercise_id": "EX_009",
+        "timestamp": "2023-10-04T19:20:05Z",
+        "error_category": "作用域错误 (Scope Error)",
+        "specific_issue": "未在函数内声明 'global count' 就尝试修改全局变量，导致 UnboundLocalError。",
+        "review_status": "unresolved",
+        "repeated_mistake_count": 2
+      },
+      {
+        "error_id": "ERR_006",
+        "linked_exercise_id": "EX_010",
+        "timestamp": "2023-10-05T20:45:05Z",
+        "error_category": "语言特性陷阱 (Anti-pattern)",
+        "specific_issue": "使用了可变对象 (list) 作为函数默认参数，会导致多次调用共享同一个列表。",
+        "review_status": "avoided",
+        "repeated_mistake_count": 2
+      },
+      {
+        "error_id": "ERR_007",
+        "linked_exercise_id": "EX_011",
+        "timestamp": "2023-10-06T19:25:05Z",
+        "error_category": "运行时错误 (Runtime Error)",
+        "specific_issue": "直接使用字典的键访问 d['b']，在键不存在时触发 KeyError。应使用 d.get()。",
+        "review_status": "resolved",
+        "repeated_mistake_count": 1
+      },
+      {
+        "error_id": "ERR_008",
+        "linked_exercise_id": "EX_013",
+        "timestamp": "2023-10-06T20:00:05Z",
+        "error_category": "概念混淆 (Conceptual Confusion)",
+        "specific_issue": "for k in dict 默认遍历的是键(keys)，学生误以为是遍历值(values)。",
+        "review_status": "unresolved",
+        "repeated_mistake_count": 2
+      },
+      {
+        "error_id": "ERR_009",
+        "linked_exercise_id": "EX_014",
+        "timestamp": "2023-10-08T20:15:05Z",
+        "error_category": "逻辑错误 (Logic Error)",
+        "specific_issue": "在 while 循环中忘记添加递减操作 n -= 1，导致死循环。",
+        "review_status": "resolved",
+        "repeated_mistake_count": 1
+      },
+      {
+        "error_id": "ERR_010",
+        "linked_exercise_id": "EX_015",
+        "timestamp": "2023-10-09T18:50:05Z",
+        "error_category": "逻辑错误 (Logic Error)",
+        "specific_issue": "编写递归函数时忘记写基线条件 (Base Case)，导致 RecursionError。",
+        "review_status": "unresolved",
+        "repeated_mistake_count": 2
+      },
+      {
+        "error_id": "ERR_011",
+        "linked_exercise_id": "EX_017",
+        "timestamp": "2023-10-12T20:30:05Z",
+        "error_category": "语言特性陷阱 (Anti-pattern)",
+        "specific_issue": "在 for 循环遍历列表时直接使用 .remove() 删除元素，破坏了迭代器结构，导致漏删。",
+        "review_status": "avoided",
+        "repeated_mistake_count": 2
+      },
+      {
+        "error_id": "ERR_012",
+        "linked_exercise_id": "EX_018",
+        "timestamp": "2023-10-15T19:20:05Z",
+        "error_category": "概念混淆 (Conceptual Confusion)",
+        "specific_issue": "（重复错误 ERR_004）再次将 print 和 return 混淆。自认为掌握，实际并未理解。",
+        "review_status": "unresolved",
+        "repeated_mistake_count": 3
+      }
+    ],
+
+    "session_timestamps": [
+      {
+        "session_id": "S_001",
+        "login_time": "2023-10-01T09:30:00Z",
+        "logout_time": "2023-10-01T11:00:00Z",
+        "active_duration_minutes": 90,
+        "primary_activity": "reading_and_exercises"
+      },
+      {
+        "session_id": "S_002",
+        "login_time": "2023-10-02T19:00:00Z",
+        "logout_time": "2023-10-02T20:00:00Z",
+        "active_duration_minutes": 60,
+        "primary_activity": "exercises"
+      },
+      {
+        "session_id": "S_003",
+        "login_time": "2023-10-04T18:00:00Z",
+        "logout_time": "2023-10-04T19:30:00Z",
+        "active_duration_minutes": 90,
+        "primary_activity": "reading_and_exercises"
+      },
+      {
+        "session_id": "S_004",
+        "login_time": "2023-10-06T19:00:00Z",
+        "logout_time": "2023-10-06T20:30:00Z",
+        "active_duration_minutes": 90,
+        "primary_activity": "exercises"
+      },
+      {
+        "session_id": "S_005",
+        "login_time": "2023-10-12T20:00:00Z",
+        "logout_time": "2023-10-12T21:00:00Z",
+        "active_duration_minutes": 60,
+        "primary_activity": "reading_and_exercises"
+      },
+      {
+        "session_id": "S_006",
+        "login_time": "2023-10-22T19:00:00Z",
+        "logout_time": "2023-10-22T20:30:00Z",
+        "active_duration_minutes": 90,
+        "primary_activity": "review_exercises"
+      }
+    ]
+  }
+}

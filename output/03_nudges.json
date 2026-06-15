@@ -1,0 +1,780 @@
+{
+  "nudges": {
+    "error": "Request timed out."
+  },
+  "selected_questions": [
+    {
+      "gap_topic": "函数基础",
+      "severity": "high",
+      "flags": [
+        "stale_knowledge",
+        "repeated_unresolved_error"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q066",
+          "tag": "函数基础",
+          "difficulty": "Easy",
+          "description": "定义一个函数 greet(name)，返回 'Hello, ' + name。",
+          "expected_concept": "函数定义与 return"
+        },
+        {
+          "id": "Q067",
+          "tag": "函数基础",
+          "difficulty": "Medium",
+          "description": "定义一个函数，接收两个参数并返回它们的商和余数。",
+          "expected_concept": "返回多个值 (元组)"
+        },
+        {
+          "id": "Q068",
+          "tag": "函数基础",
+          "difficulty": "Medium",
+          "description": "为函数参数设置默认值，使得缺省调用时变量 power 为 2。",
+          "expected_concept": "默认参数"
+        }
+      ]
+    },
+    {
+      "gap_topic": "遍历字典",
+      "severity": "high",
+      "flags": [
+        "stale_knowledge",
+        "repeated_unresolved_error"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q031",
+          "tag": "字典与集合",
+          "difficulty": "Easy",
+          "description": "创建一个空字典，并添加键值对 'name': 'Alice'。",
+          "expected_concept": "字典基本赋值"
+        },
+        {
+          "id": "Q032",
+          "tag": "字典与集合",
+          "difficulty": "Easy",
+          "description": "安全地从字典中获取键 'age' 的值，如果不存在则返回 0。",
+          "expected_concept": "get() 方法"
+        },
+        {
+          "id": "Q037",
+          "tag": "字典与集合",
+          "difficulty": "Easy",
+          "description": "创建一个集合，包含元素 1, 2, 3，并向其中添加元素 4。",
+          "expected_concept": "add() 方法"
+        }
+      ]
+    },
+    {
+      "gap_topic": "列表推导式",
+      "severity": "high",
+      "flags": [
+        "stale_knowledge",
+        "repeated_unresolved_error"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q061",
+          "tag": "推导式",
+          "difficulty": "Medium",
+          "description": "使用列表推导式生成 1 到 10 的平方数列表。",
+          "expected_concept": "列表推导式基础"
+        },
+        {
+          "id": "Q062",
+          "tag": "推导式",
+          "difficulty": "Hard",
+          "description": "使用列表推导式，从列表 lst 中筛选出所有的偶数。",
+          "expected_concept": "带 if 条件的列表推导式"
+        },
+        {
+          "id": "Q063",
+          "tag": "推导式",
+          "difficulty": "Hard",
+          "description": "使用字典推导式，将列表 ['a', 'b', 'c'] 转换为字典 {'a': 0, 'b': 1, 'c': 2}。",
+          "expected_concept": "字典推导式与 enumerate"
+        }
+      ]
+    },
+    {
+      "gap_topic": "变量作用域",
+      "severity": "high",
+      "flags": [
+        "stale_knowledge",
+        "repeated_unresolved_error"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q071",
+          "tag": "作用域与高级函数",
+          "difficulty": "Medium",
+          "description": "在函数内部修改全局变量 count 的值。",
+          "expected_concept": "global 关键字"
+        },
+        {
+          "id": "Q072",
+          "tag": "作用域与高级函数",
+          "difficulty": "Medium",
+          "description": "编写一个匿名函数 (lambda) 计算两个数的乘积。",
+          "expected_concept": "lambda 表达式"
+        },
+        {
+          "id": "Q073",
+          "tag": "作用域与高级函数",
+          "difficulty": "Hard",
+          "description": "使用 map() 将列表中的每个字符串转换为整数。",
+          "expected_concept": "map() 函数应用"
+        }
+      ]
+    },
+    {
+      "gap_topic": "递归",
+      "severity": "high",
+      "flags": [
+        "stale_knowledge",
+        "repeated_unresolved_error"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q086",
+          "tag": "基础算法与逻辑",
+          "difficulty": "Medium",
+          "description": "编写程序计算给定正整数的阶乘 (非递归写法)。",
+          "expected_concept": "累乘逻辑"
+        },
+        {
+          "id": "Q089",
+          "tag": "基础算法与逻辑",
+          "difficulty": "Medium",
+          "description": "实现线性查找：在列表中查找目标值，返回其索引，找不到返回 -1。",
+          "expected_concept": "线性遍历比较"
+        },
+        {
+          "id": "Q095",
+          "tag": "基础算法与逻辑",
+          "difficulty": "Medium",
+          "description": "求两个正整数的最大公约数 (GCD)。",
+          "expected_concept": "辗转相除法"
+        }
+      ]
+    },
+    {
+      "gap_topic": "函数基础综合",
+      "severity": "high",
+      "flags": [
+        "stale_knowledge",
+        "repeated_unresolved_error"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q066",
+          "tag": "函数基础",
+          "difficulty": "Easy",
+          "description": "定义一个函数 greet(name)，返回 'Hello, ' + name。",
+          "expected_concept": "函数定义与 return"
+        },
+        {
+          "id": "Q067",
+          "tag": "函数基础",
+          "difficulty": "Medium",
+          "description": "定义一个函数，接收两个参数并返回它们的商和余数。",
+          "expected_concept": "返回多个值 (元组)"
+        },
+        {
+          "id": "Q068",
+          "tag": "函数基础",
+          "difficulty": "Medium",
+          "description": "为函数参数设置默认值，使得缺省调用时变量 power 为 2。",
+          "expected_concept": "默认参数"
+        }
+      ]
+    },
+    {
+      "gap_topic": "For循环与range",
+      "severity": "medium",
+      "flags": [
+        "high_hint_usage",
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q052",
+          "tag": "循环结构",
+          "difficulty": "Medium",
+          "description": "使用 while 循环计算 1 到 100 的累加和。",
+          "expected_concept": "while 循环与状态更新"
+        },
+        {
+          "id": "Q053",
+          "tag": "循环结构",
+          "difficulty": "Medium",
+          "description": "遍历列表 ['apple', 'banana', 'cherry'] 并同时获取索引和元素。",
+          "expected_concept": "enumerate() 函数"
+        },
+        {
+          "id": "Q054",
+          "tag": "循环结构",
+          "difficulty": "Medium",
+          "description": "同时遍历两个等长列表 names 和 scores。",
+          "expected_concept": "zip() 函数"
+        }
+      ]
+    },
+    {
+      "gap_topic": "列表推导式 (List Comprehension)",
+      "severity": "medium",
+      "flags": [
+        "stale_knowledge",
+        "avoided_topic"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q061",
+          "tag": "推导式",
+          "difficulty": "Medium",
+          "description": "使用列表推导式生成 1 到 10 的平方数列表。",
+          "expected_concept": "列表推导式基础"
+        },
+        {
+          "id": "Q062",
+          "tag": "推导式",
+          "difficulty": "Hard",
+          "description": "使用列表推导式，从列表 lst 中筛选出所有的偶数。",
+          "expected_concept": "带 if 条件的列表推导式"
+        },
+        {
+          "id": "Q063",
+          "tag": "推导式",
+          "difficulty": "Hard",
+          "description": "使用字典推导式，将列表 ['a', 'b', 'c'] 转换为字典 {'a': 0, 'b': 1, 'c': 2}。",
+          "expected_concept": "字典推导式与 enumerate"
+        }
+      ]
+    },
+    {
+      "gap_topic": "默认参数陷阱",
+      "severity": "medium",
+      "flags": [
+        "low_self_rating",
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q071",
+          "tag": "作用域与高级函数",
+          "difficulty": "Medium",
+          "description": "在函数内部修改全局变量 count 的值。",
+          "expected_concept": "global 关键字"
+        },
+        {
+          "id": "Q072",
+          "tag": "作用域与高级函数",
+          "difficulty": "Medium",
+          "description": "编写一个匿名函数 (lambda) 计算两个数的乘积。",
+          "expected_concept": "lambda 表达式"
+        },
+        {
+          "id": "Q073",
+          "tag": "作用域与高级函数",
+          "difficulty": "Hard",
+          "description": "使用 map() 将列表中的每个字符串转换为整数。",
+          "expected_concept": "map() 函数应用"
+        }
+      ]
+    },
+    {
+      "gap_topic": "字典 (Dictionary)",
+      "severity": "medium",
+      "flags": [
+        "stale_knowledge",
+        "avoided_topic"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q033",
+          "tag": "字典与集合",
+          "difficulty": "Medium",
+          "description": "删除字典中键为 'score' 的键值对。",
+          "expected_concept": "del 关键字或 pop() 方法"
+        },
+        {
+          "id": "Q034",
+          "tag": "字典与集合",
+          "difficulty": "Medium",
+          "description": "检查字典中是否存在键 'email'。",
+          "expected_concept": "in 关键字"
+        },
+        {
+          "id": "Q035",
+          "tag": "字典与集合",
+          "difficulty": "Medium",
+          "description": "获取字典中所有的键，并转换为列表。",
+          "expected_concept": "keys() 方法"
+        }
+      ]
+    },
+    {
+      "gap_topic": "Return vs Print",
+      "severity": "medium",
+      "flags": [
+        "stale_knowledge",
+        "avoided_topic"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q067",
+          "tag": "函数基础",
+          "difficulty": "Medium",
+          "description": "定义一个函数，接收两个参数并返回它们的商和余数。",
+          "expected_concept": "返回多个值 (元组)"
+        },
+        {
+          "id": "Q068",
+          "tag": "函数基础",
+          "difficulty": "Medium",
+          "description": "为函数参数设置默认值，使得缺省调用时变量 power 为 2。",
+          "expected_concept": "默认参数"
+        },
+        {
+          "id": "Q069",
+          "tag": "函数基础",
+          "difficulty": "Hard",
+          "description": "编写一个函数，接收任意数量的位置参数并返回它们的总和。",
+          "expected_concept": "可变位置参数 *args"
+        }
+      ]
+    },
+    {
+      "gap_topic": "字典访问",
+      "severity": "medium",
+      "flags": [
+        "high_hint_usage",
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q033",
+          "tag": "字典与集合",
+          "difficulty": "Medium",
+          "description": "删除字典中键为 'score' 的键值对。",
+          "expected_concept": "del 关键字或 pop() 方法"
+        },
+        {
+          "id": "Q034",
+          "tag": "字典与集合",
+          "difficulty": "Medium",
+          "description": "检查字典中是否存在键 'email'。",
+          "expected_concept": "in 关键字"
+        },
+        {
+          "id": "Q035",
+          "tag": "字典与集合",
+          "difficulty": "Medium",
+          "description": "获取字典中所有的键，并转换为列表。",
+          "expected_concept": "keys() 方法"
+        }
+      ]
+    },
+    {
+      "gap_topic": "变量与基本类型",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q001",
+          "tag": "变量与基本类型",
+          "difficulty": "Easy",
+          "description": "声明两个变量 a 和 b，分别赋值为 15 和 4，计算它们的商并保留为浮点数。",
+          "expected_concept": "除法运算符 /"
+        },
+        {
+          "id": "Q002",
+          "tag": "变量与基本类型",
+          "difficulty": "Easy",
+          "description": "计算变量 a 和 b 的整除结果。",
+          "expected_concept": "整除运算符 //"
+        },
+        {
+          "id": "Q003",
+          "tag": "变量与基本类型",
+          "difficulty": "Easy",
+          "description": "计算 2 的 10 次方。",
+          "expected_concept": "幂运算符 **"
+        }
+      ]
+    },
+    {
+      "gap_topic": "条件判断",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q043",
+          "tag": "条件判断",
+          "difficulty": "Medium",
+          "description": "判断年份 year 是否为闰年。",
+          "expected_concept": "复合逻辑 (year%4==0 and year%100!=0) or year%400==0"
+        },
+        {
+          "id": "Q044",
+          "tag": "条件判断",
+          "difficulty": "Medium",
+          "description": "根据分数 score 返回等级：>=90为A，>=80为B，其余为C。",
+          "expected_concept": "if...elif...else 结构"
+        },
+        {
+          "id": "Q046",
+          "tag": "条件判断",
+          "difficulty": "Medium",
+          "description": "使用三元运算符，如果 x > 0 则 y = 1，否则 y = -1。",
+          "expected_concept": "三元表达式 value_if_true if condition else value_if_false"
+        }
+      ]
+    },
+    {
+      "gap_topic": "列表与索引",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q023",
+          "tag": "列表与元组",
+          "difficulty": "Medium",
+          "description": "在列表 [1, 3, 4] 的索引 1 处插入数字 2。",
+          "expected_concept": "insert() 方法"
+        },
+        {
+          "id": "Q024",
+          "tag": "列表与元组",
+          "difficulty": "Medium",
+          "description": "移除列表中的第一个值为 2 的元素。",
+          "expected_concept": "remove() 方法"
+        },
+        {
+          "id": "Q025",
+          "tag": "列表与元组",
+          "difficulty": "Medium",
+          "description": "弹出并获取列表的最后一个元素。",
+          "expected_concept": "pop() 方法"
+        }
+      ]
+    },
+    {
+      "gap_topic": "While循环",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q052",
+          "tag": "循环结构",
+          "difficulty": "Medium",
+          "description": "使用 while 循环计算 1 到 100 的累加和。",
+          "expected_concept": "while 循环与状态更新"
+        },
+        {
+          "id": "Q053",
+          "tag": "循环结构",
+          "difficulty": "Medium",
+          "description": "遍历列表 ['apple', 'banana', 'cherry'] 并同时获取索引和元素。",
+          "expected_concept": "enumerate() 函数"
+        },
+        {
+          "id": "Q054",
+          "tag": "循环结构",
+          "difficulty": "Medium",
+          "description": "同时遍历两个等长列表 names 和 scores。",
+          "expected_concept": "zip() 函数"
+        }
+      ]
+    },
+    {
+      "gap_topic": "字符串方法",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q018",
+          "tag": "字符串操作",
+          "difficulty": "Medium",
+          "description": "将字符串 'I love Java' 中的 'Java' 替换为 'Python'。",
+          "expected_concept": "replace() 方法"
+        },
+        {
+          "id": "Q019",
+          "tag": "字符串操作",
+          "difficulty": "Medium",
+          "description": "判断字符串 'start.py' 是否以 '.py' 结尾。",
+          "expected_concept": "endswith() 方法"
+        },
+        {
+          "id": "Q020",
+          "tag": "字符串操作",
+          "difficulty": "Medium",
+          "description": "使用 f-string 格式化输出：'My name is [name], I am [age] years old.'",
+          "expected_concept": "f-string 格式化"
+        }
+      ]
+    },
+    {
+      "gap_topic": "列表操作",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q023",
+          "tag": "列表与元组",
+          "difficulty": "Medium",
+          "description": "在列表 [1, 3, 4] 的索引 1 处插入数字 2。",
+          "expected_concept": "insert() 方法"
+        },
+        {
+          "id": "Q024",
+          "tag": "列表与元组",
+          "difficulty": "Medium",
+          "description": "移除列表中的第一个值为 2 的元素。",
+          "expected_concept": "remove() 方法"
+        },
+        {
+          "id": "Q025",
+          "tag": "列表与元组",
+          "difficulty": "Medium",
+          "description": "弹出并获取列表的最后一个元素。",
+          "expected_concept": "pop() 方法"
+        }
+      ]
+    },
+    {
+      "gap_topic": "条件判断综合",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q043",
+          "tag": "条件判断",
+          "difficulty": "Medium",
+          "description": "判断年份 year 是否为闰年。",
+          "expected_concept": "复合逻辑 (year%4==0 and year%100!=0) or year%400==0"
+        },
+        {
+          "id": "Q044",
+          "tag": "条件判断",
+          "difficulty": "Medium",
+          "description": "根据分数 score 返回等级：>=90为A，>=80为B，其余为C。",
+          "expected_concept": "if...elif...else 结构"
+        },
+        {
+          "id": "Q046",
+          "tag": "条件判断",
+          "difficulty": "Medium",
+          "description": "使用三元运算符，如果 x > 0 则 y = 1，否则 y = -1。",
+          "expected_concept": "三元表达式 value_if_true if condition else value_if_false"
+        }
+      ]
+    },
+    {
+      "gap_topic": "For循环与range综合",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q052",
+          "tag": "循环结构",
+          "difficulty": "Medium",
+          "description": "使用 while 循环计算 1 到 100 的累加和。",
+          "expected_concept": "while 循环与状态更新"
+        },
+        {
+          "id": "Q053",
+          "tag": "循环结构",
+          "difficulty": "Medium",
+          "description": "遍历列表 ['apple', 'banana', 'cherry'] 并同时获取索引和元素。",
+          "expected_concept": "enumerate() 函数"
+        },
+        {
+          "id": "Q054",
+          "tag": "循环结构",
+          "difficulty": "Medium",
+          "description": "同时遍历两个等长列表 names 和 scores。",
+          "expected_concept": "zip() 函数"
+        }
+      ]
+    },
+    {
+      "gap_topic": "变量作用域综合",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q071",
+          "tag": "作用域与高级函数",
+          "difficulty": "Medium",
+          "description": "在函数内部修改全局变量 count 的值。",
+          "expected_concept": "global 关键字"
+        },
+        {
+          "id": "Q072",
+          "tag": "作用域与高级函数",
+          "difficulty": "Medium",
+          "description": "编写一个匿名函数 (lambda) 计算两个数的乘积。",
+          "expected_concept": "lambda 表达式"
+        },
+        {
+          "id": "Q073",
+          "tag": "作用域与高级函数",
+          "difficulty": "Hard",
+          "description": "使用 map() 将列表中的每个字符串转换为整数。",
+          "expected_concept": "map() 函数应用"
+        }
+      ]
+    },
+    {
+      "gap_topic": "默认参数陷阱综合",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q071",
+          "tag": "作用域与高级函数",
+          "difficulty": "Medium",
+          "description": "在函数内部修改全局变量 count 的值。",
+          "expected_concept": "global 关键字"
+        },
+        {
+          "id": "Q072",
+          "tag": "作用域与高级函数",
+          "difficulty": "Medium",
+          "description": "编写一个匿名函数 (lambda) 计算两个数的乘积。",
+          "expected_concept": "lambda 表达式"
+        },
+        {
+          "id": "Q073",
+          "tag": "作用域与高级函数",
+          "difficulty": "Hard",
+          "description": "使用 map() 将列表中的每个字符串转换为整数。",
+          "expected_concept": "map() 函数应用"
+        }
+      ]
+    },
+    {
+      "gap_topic": "字典遍历综合",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q033",
+          "tag": "字典与集合",
+          "difficulty": "Medium",
+          "description": "删除字典中键为 'score' 的键值对。",
+          "expected_concept": "del 关键字或 pop() 方法"
+        },
+        {
+          "id": "Q034",
+          "tag": "字典与集合",
+          "difficulty": "Medium",
+          "description": "检查字典中是否存在键 'email'。",
+          "expected_concept": "in 关键字"
+        },
+        {
+          "id": "Q035",
+          "tag": "字典与集合",
+          "difficulty": "Medium",
+          "description": "获取字典中所有的键，并转换为列表。",
+          "expected_concept": "keys() 方法"
+        }
+      ]
+    },
+    {
+      "gap_topic": "递归综合",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q086",
+          "tag": "基础算法与逻辑",
+          "difficulty": "Medium",
+          "description": "编写程序计算给定正整数的阶乘 (非递归写法)。",
+          "expected_concept": "累乘逻辑"
+        },
+        {
+          "id": "Q089",
+          "tag": "基础算法与逻辑",
+          "difficulty": "Medium",
+          "description": "实现线性查找：在列表中查找目标值，返回其索引，找不到返回 -1。",
+          "expected_concept": "线性遍历比较"
+        },
+        {
+          "id": "Q095",
+          "tag": "基础算法与逻辑",
+          "difficulty": "Medium",
+          "description": "求两个正整数的最大公约数 (GCD)。",
+          "expected_concept": "辗转相除法"
+        }
+      ]
+    },
+    {
+      "gap_topic": "列表操作综合",
+      "severity": "low",
+      "flags": [
+        "stale_knowledge"
+      ],
+      "recommended_questions": [
+        {
+          "id": "Q023",
+          "tag": "列表与元组",
+          "difficulty": "Medium",
+          "description": "在列表 [1, 3, 4] 的索引 1 处插入数字 2。",
+          "expected_concept": "insert() 方法"
+        },
+        {
+          "id": "Q024",
+          "tag": "列表与元组",
+          "difficulty": "Medium",
+          "description": "移除列表中的第一个值为 2 的元素。",
+          "expected_concept": "remove() 方法"
+        },
+        {
+          "id": "Q025",
+          "tag": "列表与元组",
+          "difficulty": "Medium",
+          "description": "弹出并获取列表的最后一个元素。",
+          "expected_concept": "pop() 方法"
+        }
+      ]
+    }
+  ],
+  "nudge_evaluation": {
+    "score": "1",
+    "approved": "false",
+    "strengths": [],
+    "weaknesses": [
+      "输出完全缺失，仅包含错误信息",
+      "未能生成任何有效nudge"
+    ],
+    "feedback": "由于超时错误，没有生成任何nudge。请确保请求配置正确，避免超时，并重新生成完整的nudge集合。"
+  },
+  "reflection_rounds": 1
+}

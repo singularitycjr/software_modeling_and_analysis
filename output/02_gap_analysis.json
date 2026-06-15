@@ -1,0 +1,833 @@
+{
+  "rule_based_gaps": [
+    {
+      "topic": "函数基础",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 967 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "repeated_unresolved_error",
+          "detail": "混淆了 print (输出到终端) 和 return (函数返回值)。 (x2)",
+          "severity": "high"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 90.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 4.0,
+        "note_count": 1,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 2,
+        "unresolved_errors": [
+          {
+            "error_id": "ERR_004",
+            "timestamp": "2023-10-04T18:40:05+00:00",
+            "category": "概念混淆 (Conceptual Confusion)",
+            "specific_issue": "混淆了 print (输出到终端) 和 return (函数返回值)。",
+            "review_status": "unresolved",
+            "repeat_count": 2
+          }
+        ],
+        "days_since_last_activity": 967
+      }
+    },
+    {
+      "topic": "遍历字典",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 965 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "repeated_unresolved_error",
+          "detail": "for k in dict 默认遍历的是键(keys)，学生误以为是遍历值(values)。 (x2)",
+          "severity": "high"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 40.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 4.0,
+        "note_count": 1,
+        "has_code_snippets": true,
+        "error_count": 1,
+        "total_error_repeats": 2,
+        "unresolved_errors": [
+          {
+            "error_id": "ERR_008",
+            "timestamp": "2023-10-06T20:00:05+00:00",
+            "category": "概念混淆 (Conceptual Confusion)",
+            "specific_issue": "for k in dict 默认遍历的是键(keys)，学生误以为是遍历值(values)。",
+            "review_status": "unresolved",
+            "repeat_count": 2
+          }
+        ],
+        "days_since_last_activity": 965
+      }
+    },
+    {
+      "topic": "列表推导式",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 968 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "repeated_unresolved_error",
+          "detail": "求余运算符 '%' 理解偏差：偶数应为 '% 2 == 0'，写成了 '% 2 == 1'。 (x2)",
+          "severity": "high"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 120.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 2,
+        "unresolved_errors": [
+          {
+            "error_id": "ERR_003",
+            "timestamp": "2023-10-03T20:30:05+00:00",
+            "category": "逻辑错误 (Logic Error)",
+            "specific_issue": "求余运算符 '%' 理解偏差：偶数应为 '% 2 == 0'，写成了 '% 2 == 1'。",
+            "review_status": "unresolved",
+            "repeat_count": 2
+          }
+        ],
+        "days_since_last_activity": 968
+      }
+    },
+    {
+      "topic": "变量作用域",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 967 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "repeated_unresolved_error",
+          "detail": "未在函数内声明 'global count' 就尝试修改全局变量，导致 UnboundLocalError。 (x2)",
+          "severity": "high"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 180.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 2,
+        "unresolved_errors": [
+          {
+            "error_id": "ERR_005",
+            "timestamp": "2023-10-04T19:20:05+00:00",
+            "category": "作用域错误 (Scope Error)",
+            "specific_issue": "未在函数内声明 'global count' 就尝试修改全局变量，导致 UnboundLocalError。",
+            "review_status": "unresolved",
+            "repeat_count": 2
+          }
+        ],
+        "days_since_last_activity": 967
+      }
+    },
+    {
+      "topic": "递归",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 962 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "repeated_unresolved_error",
+          "detail": "编写递归函数时忘记写基线条件 (Base Case)，导致 RecursionError。 (x2)",
+          "severity": "high"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 210.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 2,
+        "unresolved_errors": [
+          {
+            "error_id": "ERR_010",
+            "timestamp": "2023-10-09T18:50:05+00:00",
+            "category": "逻辑错误 (Logic Error)",
+            "specific_issue": "编写递归函数时忘记写基线条件 (Base Case)，导致 RecursionError。",
+            "review_status": "unresolved",
+            "repeat_count": 2
+          }
+        ],
+        "days_since_last_activity": 962
+      }
+    },
+    {
+      "topic": "函数基础综合",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 956 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "repeated_unresolved_error",
+          "detail": "（重复错误 ERR_004）再次将 print 和 return 混淆。自认为掌握，实际并未理解。 (x3)",
+          "severity": "high"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 45.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 3,
+        "unresolved_errors": [
+          {
+            "error_id": "ERR_012",
+            "timestamp": "2023-10-15T19:20:05+00:00",
+            "category": "概念混淆 (Conceptual Confusion)",
+            "specific_issue": "（重复错误 ERR_004）再次将 print 和 return 混淆。自认为掌握，实际并未理解。",
+            "review_status": "unresolved",
+            "repeat_count": 3
+          }
+        ],
+        "days_since_last_activity": 956
+      }
+    },
+    {
+      "topic": "For循环与range",
+      "flags": [
+        {
+          "type": "high_hint_usage",
+          "detail": "Hint rate 50%",
+          "severity": "medium"
+        },
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 969 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 2,
+        "correct_count": 1,
+        "accuracy": 0.5,
+        "avg_time_spent": 37.5,
+        "hint_usage_rate": 0.5,
+        "self_rated_understanding": 3.0,
+        "note_count": 1,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 1,
+        "unresolved_errors": [],
+        "days_since_last_activity": 969
+      }
+    },
+    {
+      "topic": "列表推导式 (List Comprehension)",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 968 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "avoided_topic",
+          "detail": "No exercises attempted",
+          "severity": "medium"
+        }
+      ],
+      "stats": {
+        "total_exercises": 0,
+        "correct_count": 0,
+        "accuracy": 0,
+        "avg_time_spent": 0,
+        "hint_usage_rate": 0,
+        "self_rated_understanding": 4.0,
+        "note_count": 1,
+        "has_code_snippets": true,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 968
+      }
+    },
+    {
+      "topic": "变量作用域 (Scope)",
+      "flags": [
+        {
+          "type": "low_self_rating",
+          "detail": "Self-rated 2.0/5",
+          "severity": "medium"
+        },
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 967 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "avoided_topic",
+          "detail": "No exercises attempted",
+          "severity": "medium"
+        }
+      ],
+      "stats": {
+        "total_exercises": 0,
+        "correct_count": 0,
+        "accuracy": 0,
+        "avg_time_spent": 0,
+        "hint_usage_rate": 0,
+        "self_rated_understanding": 2.0,
+        "note_count": 1,
+        "has_code_snippets": true,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 967
+      }
+    },
+    {
+      "topic": "默认参数陷阱",
+      "flags": [
+        {
+          "type": "low_self_rating",
+          "detail": "Self-rated 1.0/5",
+          "severity": "medium"
+        },
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 966 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 60.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 1.0,
+        "note_count": 1,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 2,
+        "unresolved_errors": [],
+        "days_since_last_activity": 966
+      }
+    },
+    {
+      "topic": "字典 (Dictionary)",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 965 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "avoided_topic",
+          "detail": "No exercises attempted",
+          "severity": "medium"
+        }
+      ],
+      "stats": {
+        "total_exercises": 0,
+        "correct_count": 0,
+        "accuracy": 0,
+        "avg_time_spent": 0,
+        "hint_usage_rate": 0,
+        "self_rated_understanding": 4.0,
+        "note_count": 1,
+        "has_code_snippets": true,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 965
+      }
+    },
+    {
+      "topic": "递归 (Recursion)",
+      "flags": [
+        {
+          "type": "low_self_rating",
+          "detail": "Self-rated 2.0/5",
+          "severity": "medium"
+        },
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 962 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "avoided_topic",
+          "detail": "No exercises attempted",
+          "severity": "medium"
+        }
+      ],
+      "stats": {
+        "total_exercises": 0,
+        "correct_count": 0,
+        "accuracy": 0,
+        "avg_time_spent": 0,
+        "hint_usage_rate": 0,
+        "self_rated_understanding": 2.0,
+        "note_count": 1,
+        "has_code_snippets": true,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 962
+      }
+    },
+    {
+      "topic": "一边遍历一边删除",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 959 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "avoided_topic",
+          "detail": "No exercises attempted",
+          "severity": "medium"
+        }
+      ],
+      "stats": {
+        "total_exercises": 0,
+        "correct_count": 0,
+        "accuracy": 0,
+        "avg_time_spent": 0,
+        "hint_usage_rate": 0,
+        "self_rated_understanding": 3.0,
+        "note_count": 1,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 959
+      }
+    },
+    {
+      "topic": "Return vs Print",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 956 days ago",
+          "severity": "low"
+        },
+        {
+          "type": "avoided_topic",
+          "detail": "No exercises attempted",
+          "severity": "medium"
+        }
+      ],
+      "stats": {
+        "total_exercises": 0,
+        "correct_count": 0,
+        "accuracy": 0,
+        "avg_time_spent": 0,
+        "hint_usage_rate": 0,
+        "self_rated_understanding": 4.0,
+        "note_count": 1,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 956
+      }
+    },
+    {
+      "topic": "字典访问",
+      "flags": [
+        {
+          "type": "high_hint_usage",
+          "detail": "Hint rate 50%",
+          "severity": "medium"
+        },
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 965 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 2,
+        "correct_count": 1,
+        "accuracy": 0.5,
+        "avg_time_spent": 40.0,
+        "hint_usage_rate": 0.5,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 1,
+        "unresolved_errors": [],
+        "days_since_last_activity": 965
+      }
+    },
+    {
+      "topic": "变量与基本类型",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 971 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 1,
+        "accuracy": 1.0,
+        "avg_time_spent": 30.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 5.0,
+        "note_count": 1,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 971
+      }
+    },
+    {
+      "topic": "条件判断",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 971 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 2,
+        "correct_count": 1,
+        "accuracy": 0.5,
+        "avg_time_spent": 32.5,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 4.0,
+        "note_count": 1,
+        "has_code_snippets": true,
+        "error_count": 1,
+        "total_error_repeats": 1,
+        "unresolved_errors": [],
+        "days_since_last_activity": 971
+      }
+    },
+    {
+      "topic": "列表与索引",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 969 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 1,
+        "accuracy": 1.0,
+        "avg_time_spent": 25.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 5.0,
+        "note_count": 1,
+        "has_code_snippets": true,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 969
+      }
+    },
+    {
+      "topic": "While循环",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 963 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 150.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 5.0,
+        "note_count": 1,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 1,
+        "unresolved_errors": [],
+        "days_since_last_activity": 963
+      }
+    },
+    {
+      "topic": "字符串方法",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 961 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 1,
+        "accuracy": 1.0,
+        "avg_time_spent": 25.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 5.0,
+        "note_count": 1,
+        "has_code_snippets": true,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 961
+      }
+    },
+    {
+      "topic": "列表操作",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 959 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 180.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 1,
+        "total_error_repeats": 2,
+        "unresolved_errors": [],
+        "days_since_last_activity": 959
+      }
+    },
+    {
+      "topic": "条件判断综合",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 955 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 60.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 955
+      }
+    },
+    {
+      "topic": "For循环与range综合",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 955 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 30.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 955
+      }
+    },
+    {
+      "topic": "变量作用域综合",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 953 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 90.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 953
+      }
+    },
+    {
+      "topic": "默认参数陷阱综合",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 953 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 40.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 953
+      }
+    },
+    {
+      "topic": "字典遍历综合",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 951 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 30.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 951
+      }
+    },
+    {
+      "topic": "递归综合",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 950 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 120.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 950
+      }
+    },
+    {
+      "topic": "列表操作综合",
+      "flags": [
+        {
+          "type": "stale_knowledge",
+          "detail": "Last activity 949 days ago",
+          "severity": "low"
+        }
+      ],
+      "stats": {
+        "total_exercises": 1,
+        "correct_count": 0,
+        "accuracy": 0.0,
+        "avg_time_spent": 100.0,
+        "hint_usage_rate": 0.0,
+        "self_rated_understanding": 0,
+        "note_count": 0,
+        "has_code_snippets": false,
+        "error_count": 0,
+        "total_error_repeats": 0,
+        "unresolved_errors": [],
+        "days_since_last_activity": 949
+      }
+    }
+  ],
+  "gap_report": {
+    "error": "Request timed out."
+  },
+  "gap_evaluation": {
+    "score": "3",
+    "approved": "false",
+    "strengths": [
+      "提供了基于规则的兜底缺口列表，结构清晰"
+    ],
+    "weaknesses": [
+      "Detected gaps因超时完全失败，未生成任何分析结果",
+      "Rule-based gaps未结合学生实际答题表现进行深度分析，大量标记为'stale_knowledge'，缺乏针对性和准确性",
+      "出现重复主题（如'列表推导式'与'列表推导式 (List Comprehension)'），混淆来源",
+      "建议类型（如'avoided_topic'、'stale_knowledge'）过于笼统，无法转化为可执行的学习计划"
+    ],
+    "feedback": "Agent因超时未能完成缺口检测，只能输出基于简单规则的呆板列表，完全未利用学生数据中的accuracy和errors信息进行个性化分析。需要重新生成输出。请确保：1) 解决超时问题（如优化prompt或缩短处理时间）；2) 根据学生的实际错误题型、准确率变化和练习次数，识别具体知识缺口并给出有依据的nudge；3) 合并重复主题，避免混淆；4) 建议应具体、可执行，例如推荐针对性练习或复习知识点。"
+  },
+  "reflection_rounds": 1
+}

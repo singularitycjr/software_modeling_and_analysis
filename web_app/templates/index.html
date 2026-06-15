@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAS Agentic Tutor — Teams 14</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="/static/style.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-diagram-3-fill"></i> MAS Agentic Tutor — Teams 14
+            </a>
+            <span class="navbar-text text-light opacity-75">Multi-Agent System for Action-Oriented Tutoring</span>
+        </div>
+    </nav>
+
+    <div class="container-fluid mt-3 mb-5">
+        <!-- Header -->
+        <div class="row mb-3">
+            <div class="col-12 text-center">
+                <h3 class="fw-bold text-primary">
+                    <i class="bi bi-cpu"></i> Multi-Agent Tutoring Dashboard
+                </h3>
+                <p class="text-muted">基于 MAS 架构的行动导向型智能辅导系统 — Orchestrator + 4 Agents + Reflection Loop</p>
+            </div>
+        </div>
+
+        <!-- Tabs -->
+        <ul class="nav nav-pills d-flex justify-content-center border-0 mb-3" id="mainTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active rounded-pill px-4 py-2 mx-1 shadow-sm" id="mas-tab" data-bs-toggle="tab" data-bs-target="#masViz" type="button">
+                    <i class="bi bi-diagram-3"></i> MAS Architecture
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link rounded-pill px-4 py-2 mx-1 shadow-sm" id="trace-tab" data-bs-toggle="tab" data-bs-target="#tracePanel" type="button">
+                    <i class="bi bi-journal-bookmark-fill"></i> Student Trace
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link rounded-pill px-4 py-2 mx-1 shadow-sm" id="analysis-tab" data-bs-toggle="tab" data-bs-target="#analysisPanel" type="button">
+                    <i class="bi bi-graph-up-arrow"></i> Analysis & Results
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link rounded-pill px-4 py-2 mx-1 shadow-sm" id="questions-tab" data-bs-toggle="tab" data-bs-target="#questionsPanel" type="button">
+                    <i class="bi bi-ui-checks-grid"></i> Question Bank
+                </button>
+            </li>
+        </ul>
+
+        <!-- Tab Content -->
+        <div class="tab-content">
+
+            <!-- ===== MAS Architecture Visualization ===== -->
+            <div class="tab-pane fade show active" id="masViz" role="tabpanel">
+                <div class="row">
+                    <!-- Architecture Diagram -->
+                    <div class="col-lg-8">
+                        <div class="card shadow-sm border-0 mb-3">
+                            <div class="card-header bg-primary text-white fw-bold">
+                                <i class="bi bi-diagram-3-fill"></i> MAS Architecture Diagram
+                            </div>
+                            <div class="card-body">
+                                <div id="archDiagram" class="mas-arch-diagram">
+                                    <!-- Orchestrator -->
+                                    <div class="mas-node orchestrator">
+                                        <div class="node-icon"><i class="bi bi-gear-fill"></i></div>
+                                        <div class="node-label">Orchestrator</div>
+                                        <div class="node-desc">Coordinates workflow &amp; manages reflection loops</div>
+                                    </div>
+
+                                    <div class="mas-arrow-row">
+                                        <div class="mas-arrow down" data-label="dispatch"></div>
+                                    </div>
+
+                                    <!-- Agent Row -->
+                                    <div class="mas-agent-row">
+                                        <div class="mas-node agent trace">
+                                            <div class="node-icon"><i class="bi bi-search"></i></div>
+                                            <div class="node-label">TraceAnalyzer</div>
+                                            <div class="node-desc">Parse &amp; Index</div>
+                                        </div>
+                                        <div class="mas-node agent gap">
+                                            <div class="node-icon"><i class="bi bi-bullseye"></i></div>
+                                            <div class="node-label">GapDetector</div>
+                                            <div class="node-desc">Rule + LLM</div>
+                                        </div>
+                                        <div class="mas-node agent nudge">
+                                            <div class="node-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+                                            <div class="node-label">NudgeGenerator</div>
+                                            <div class="node-desc">Action Nudges</div>
+                                        </div>
+                                        <div class="mas-node agent evaluator">
+                                            <div class="node-icon"><i class="bi bi-shield-check"></i></div>
+                                            <div class="node-label">Evaluator</div>
+                                            <div class="node-desc">Quality Gate</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Shared Memory & Message Bus -->
+                                    <div class="mas-infra-row">
+                                        <div class="mas-node infra memory">
+                                            <div class="node-icon"><i class="bi bi-database-fill"></i></div>
+                                            <div class="node-label">Shared Memory</div>
+                                            <div class="node-desc">student_index, gap_result, nudge_result, evaluations</div>
+                                        </div>
+                                        <div class="mas-node infra bus">
+                                            <div class="node-icon"><i class="bi bi-megaphone-fill"></i></div>
+                                            <div class="node-label">Message Bus</div>
+                                            <div class="node-desc">Pub/Sub inter-agent communication</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Reflection Loop Indicator -->
+                                    <div class="reflection-badge">
+                                        <span class="badge bg-warning text-dark px-3 py-2 shadow">
+                                            <i class="bi bi-arrow-repeat"></i> Reflection Loop: Evaluator ↔ GapDetector / NudgeGenerator (max 2 rounds)
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Agent Communication Log -->
+                    <div class="col-lg-4">
+                        <div class="card shadow-sm border-0 mb-3">
+                            <div class="card-header bg-dark text-white fw-bold">
+                                <i class="bi bi-chat-dots-fill"></i> Agent Communication Log
+                            </div>
+                            <div class="card-body p-0" style="max-height: 520px; overflow-y: auto;">
+                                <div id="agentLog" class="agent-log-list">
+                                    <div class="text-muted text-center py-4">
+                                        <i class="bi bi-hourglass"></i> Run the MAS pipeline to see agent messages
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- MAS Summary -->
+                        <div class="card shadow-sm border-0">
+                            <div class="card-header bg-success text-white fw-bold">
+                                <i class="bi bi-clipboard-data"></i> Execution Summary
+                            </div>
+                            <div class="card-body" id="masSummary">
+                                <span class="text-muted">Run pipeline to see summary</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Student Trace ===== -->
+            <div class="tab-pane fade" id="tracePanel" role="tabpanel">
+                <div class="card mb-3 shadow-sm border-0">
+                    <div class="card-header bg-primary text-white fw-bold">
+                        <i class="bi bi-person-badge"></i> Student Profile
+                    </div>
+                    <div class="card-body bg-light" id="studentProfile">Loading...</div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card mb-3 shadow-sm border-0">
+                            <div class="card-header bg-info text-white fw-bold">
+                                <i class="bi bi-pencil-square"></i> Learning Notes
+                            </div>
+                            <div class="card-body" id="studentNotes" style="max-height:500px;overflow-y:auto;">Loading...</div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card mb-3 shadow-sm border-0">
+                            <div class="card-header bg-warning text-dark fw-bold">
+                                <i class="bi bi-exclamation-octagon-fill"></i> Error History
+                            </div>
+                            <div class="card-body" id="studentErrors" style="max-height:500px;overflow-y:auto;">Loading...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Analysis & Results ===== -->
+            <div class="tab-pane fade" id="analysisPanel" role="tabpanel">
+                <div class="card mb-3 shadow-sm border-0 bg-light">
+                    <div class="card-body text-center py-4">
+                        <button id="runAnalysisBtn" class="btn btn-danger btn-lg shadow-sm px-5 rounded-pill mb-2">
+                            <i class="bi bi-magic"></i> Run MAS Pipeline
+                        </button>
+                        <div id="analysisStatus" class="text-muted fw-bold"></div>
+                    </div>
+                </div>
+
+                <!-- Student Index -->
+                <div class="card mb-3 shadow-sm border-0">
+                    <div class="card-header bg-white text-primary border-bottom border-primary border-3 fw-bold">
+                        <i class="bi bi-person-bounding-box"></i> Student Index (Agent: TraceAnalyzer)
+                    </div>
+                    <div class="card-body bg-light" style="max-height:500px;overflow-y:auto;">
+                        <div id="resStudentIndex" class="text-muted">Run the pipeline first</div>
+                    </div>
+                </div>
+
+                <!-- Gap Analysis -->
+                <div class="card mb-3 shadow-sm border-0">
+                    <div class="card-header bg-white text-danger border-bottom border-danger border-3 fw-bold">
+                        <i class="bi bi-bullseye"></i> Gap Analysis (Agent: GapDetector + Evaluator)
+                    </div>
+                    <div class="card-body bg-light" style="max-height:500px;overflow-y:auto;">
+                        <div id="resGapAnalysis" class="text-muted">Run the pipeline first</div>
+                    </div>
+                </div>
+
+                <!-- Nudges -->
+                <div class="card mb-3 shadow-sm border-0">
+                    <div class="card-header bg-white text-success border-bottom border-success border-3 fw-bold">
+                        <i class="bi bi-lightning-charge-fill"></i> Action Nudges (Agent: NudgeGenerator + Evaluator)
+                    </div>
+                    <div class="card-body bg-light" style="max-height:500px;overflow-y:auto;">
+                        <div id="resNudges" class="text-muted">Run the pipeline first</div>
+                    </div>
+                </div>
+
+                <!-- Evaluations -->
+                <div class="card mb-3 shadow-sm border-0">
+                    <div class="card-header bg-white text-warning border-bottom border-warning border-3 fw-bold">
+                        <i class="bi bi-shield-check"></i> Agent Evaluation Results (Evaluator Reflection)
+                    </div>
+                    <div class="card-body bg-light">
+                        <div id="resEvaluations" class="text-muted">Run the pipeline first</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Question Bank ===== -->
+            <div class="tab-pane fade" id="questionsPanel" role="tabpanel">
+                <div class="card shadow-sm border-0">
+                    <div class="card-header bg-white text-primary py-3 fw-bold fs-5">
+                        <i class="bi bi-ui-checks-grid me-2"></i> Question Bank
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive" style="max-height:700px;overflow-y:auto;">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light sticky-top">
+                                    <tr>
+                                        <th class="ps-4 py-3">ID</th>
+                                        <th class="py-3">Tag</th>
+                                        <th class="py-3">Difficulty</th>
+                                        <th class="py-3">Description</th>
+                                        <th class="pe-4 py-3">Concept</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="questionsTableBody">
+                                    <tr><td colspan="5" class="text-center py-4 text-muted">Loading...</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>

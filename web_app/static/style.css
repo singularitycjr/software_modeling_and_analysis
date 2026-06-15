@@ -1,0 +1,101 @@
+body {
+    background-color: #f4f6f9;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.card { box-shadow: 0 4px 15px rgba(0,0,0,0.05); border: none; border-radius: 12px; }
+.card-header { font-weight: 600; border-top-left-radius: 12px !important; border-top-right-radius: 12px !important; padding: 0.85rem 1.25rem; }
+
+.nav-pills .nav-link {
+    transition: all 0.3s ease;
+    background: #fff;
+    border: 1px solid #dee2e6;
+}
+.nav-pills .nav-link:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.nav-pills .nav-link.active {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(13,110,253,0.25) !important;
+    background-color: #0d6efd !important; color: white !important; border-color: #0d6efd !important;
+}
+
+/* ===== MAS Architecture Diagram ===== */
+.mas-arch-diagram {
+    padding: 20px 10px;
+    text-align: center;
+    position: relative;
+}
+.mas-node {
+    display: inline-block;
+    border-radius: 12px;
+    padding: 12px 16px;
+    margin: 6px;
+    text-align: center;
+    vertical-align: top;
+    transition: all 0.3s ease;
+    min-width: 120px;
+}
+.mas-node:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
+.mas-node .node-icon { font-size: 1.5rem; margin-bottom: 4px; }
+.mas-node .node-label { font-weight: 700; font-size: 0.95rem; }
+.mas-node .node-desc { font-size: 0.75rem; opacity: 0.8; margin-top: 2px; }
+
+.mas-node.orchestrator { background: linear-gradient(135deg, #6f42c1, #9b59b6); color: white; min-width: 280px; }
+.mas-node.agent.trace { background: linear-gradient(135deg, #0d6efd, #3b82f6); color: white; }
+.mas-node.agent.gap { background: linear-gradient(135deg, #dc3545, #ef4444); color: white; }
+.mas-node.agent.nudge { background: linear-gradient(135deg, #198754, #22c55e); color: white; }
+.mas-node.agent.evaluator { background: linear-gradient(135deg, #f59e0b, #eab308); color: #333; }
+.mas-node.infra.memory { background: linear-gradient(135deg, #64748b, #94a3b8); color: white; }
+.mas-node.infra.bus { background: linear-gradient(135deg, #334155, #475569); color: white; }
+
+.mas-agent-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.mas-infra-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+
+.mas-arrow-row { text-align: center; margin: 8px 0; }
+.mas-arrow.down::after { content: "▼ dispatch"; font-size: 1.2rem; color: #6f42c1; }
+
+.reflection-badge { margin-top: 16px; text-align: center; }
+
+/* ===== Agent Log ===== */
+.agent-log-list { list-style: none; padding: 0; margin: 0; }
+.agent-log-item {
+    padding: 8px 12px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+.agent-log-item:last-child { border-bottom: none; }
+.agent-log-item .log-time { color: #94a3b8; white-space: nowrap; min-width: 70px; font-family: monospace; font-size: 0.75rem; }
+.agent-log-item .log-agent { font-weight: 700; white-space: nowrap; min-width: 100px; }
+.agent-log-item .log-msg { color: #475569; }
+
+.agent-tag-trace { color: #0d6efd; }
+.agent-tag-gap { color: #dc3545; }
+.agent-tag-nudge { color: #198754; }
+.agent-tag-evaluator { color: #f59e0b; }
+.agent-tag-orchestrator { color: #6f42c1; }
+
+/* ===== Nudge Items ===== */
+.nudge-item {
+    border-left: 6px solid #0d6efd;
+    background-color: #ffffff;
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+.nudge-item:hover { transform: translateX(4px); }
+
+/* ===== Questions Table ===== */
+.custom-questions-table tbody tr {
+    transition: all 0.2s ease;
+    border-bottom: 1px solid #f1f4f8;
+}
+.custom-questions-table tbody tr:hover {
+    background-color: #f8fbff;
+    box-shadow: 0 2px 8px rgba(13,110,253,0.05);
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #a8a8a8; }
