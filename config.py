@@ -15,6 +15,7 @@ LLM_TIMEOUT = 30  # seconds per API call
 
 # ========== MAS Configuration ==========
 MAX_REFLECTION_ROUNDS = 2  # max debate rounds between evaluator and other agents
+QUALITY_THRESHOLD = 7      # minimum score for evaluation approval
 
 # ========== Simulation Mode ==========
 # Set to True to use pre-crafted mock LLM responses (no real API calls).

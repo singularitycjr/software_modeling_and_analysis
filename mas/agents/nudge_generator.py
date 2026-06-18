@@ -10,6 +10,7 @@ import os
 import json
 
 from mas.base_agent import BaseAgent
+from mas.schema_gate import validate_json_parseable, validate_nudge_report, SchemaViolation
 from utils import load_prompt, call_llm
 
 
@@ -40,7 +41,12 @@ class NudgeGeneratorAgent(BaseAgent):
         )
 
     def handle_message(self, msg):
-        pass
+        payload = msg.get("payload", {}) if isinstance(msg, dict) else {}
+        action = payload.get("type")
+        if action == "evaluation_result" and not payload.get("approved", True):
+            feedback = payload.get("feedback", "")
+            if feedback:
+                self.run_with_feedback(feedback)
 
     def run(self):
         self.send("system.log", {"status": "started", "stage": "NudgeGenerator"})
@@ -97,10 +103,15 @@ class NudgeGeneratorAgent(BaseAgent):
             system_prompt = load_prompt("nudge_generation.txt", PROMPTS_DIR)
             user_prompt = self._build_input(gap_result, selected_questions)
             llm_result = call_llm(system_prompt, user_prompt)
-            try:
-                return json.loads(llm_result)
-            except json.JSONDecodeError:
-                return {"raw_llm_output": llm_result}
+            parsed = validate_json_parseable(llm_result, self.name)
+            validated = validate_nudge_report(parsed, self.name)
+            return validated
+        except SchemaViolation as e:
+            self.send("system.log", {
+                "status": "schema_violation", "stage": self.name,
+                "violations": e.violations,
+            })
+            return {"schema_violation": True, "violations": e.violations, "raw": llm_result}
         except Exception as e:
             return {"error": str(e)}
 
@@ -146,9 +157,14 @@ class NudgeGeneratorAgent(BaseAgent):
             base_input = self._build_input(gap_result, selected_questions)
             user_prompt = base_input + f"\n\n=== Evaluator Feedback (address these concerns) ===\n{feedback}"
             llm_result = call_llm(system_prompt, user_prompt)
-            try:
-                return json.loads(llm_result)
-            except json.JSONDecodeError:
-                return {"raw_llm_output": llm_result}
+            parsed = validate_json_parseable(llm_result, self.name)
+            validated = validate_nudge_report(parsed, self.name)
+            return validated
+        except SchemaViolation as e:
+            self.send("system.log", {
+                "status": "schema_violation", "stage": self.name,
+                "violations": e.violations,
+            })
+            return {"schema_violation": True, "violations": e.violations, "raw": llm_result}
         except Exception as e:
             return {"error": str(e)}
