@@ -1,0 +1,1179 @@
+{
+  "student_profile": {
+    "student_id": "STU_2023001",
+    "subject": "Python编程与基础算法",
+    "timezone": "Asia/Shanghai",
+    "learning_style": "passive_reader"
+  },
+  "question_bank": [
+    {
+      "id": "Q001",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "声明两个变量 a 和 b，分别赋值为 15 和 4，计算它们的商并保留为浮点数。",
+      "expected_concept": "除法运算符 /"
+    },
+    {
+      "id": "Q002",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "计算变量 a 和 b 的整除结果。",
+      "expected_concept": "整除运算符 //"
+    },
+    {
+      "id": "Q003",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "计算 2 的 10 次方。",
+      "expected_concept": "幂运算符 **"
+    },
+    {
+      "id": "Q004",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "不使用第三个变量，交换变量 x 和 y 的值。",
+      "expected_concept": "元组解包赋值"
+    },
+    {
+      "id": "Q005",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "将字符串 '123' 转换为整数，并加上 7。",
+      "expected_concept": "类型转换 int()"
+    },
+    {
+      "id": "Q006",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "将浮点数 3.14 转换为字符串类型。",
+      "expected_concept": "类型转换 str()"
+    },
+    {
+      "id": "Q007",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "检查变量 c 的数据类型是否为浮点数。",
+      "expected_concept": "type() 或 isinstance()"
+    },
+    {
+      "id": "Q008",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "将变量 num 的值四舍五入保留两位小数。",
+      "expected_concept": "round() 函数"
+    },
+    {
+      "id": "Q009",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "判断布尔值 True 和 False 的逻辑与运算结果。",
+      "expected_concept": "逻辑运算符 and"
+    },
+    {
+      "id": "Q010",
+      "tag": "变量与基本类型",
+      "difficulty": "Easy",
+      "description": "判断变量 val 是否不等于 0。",
+      "expected_concept": "比较运算符 !="
+    },
+    {
+      "id": "Q011",
+      "tag": "字符串操作",
+      "difficulty": "Easy",
+      "description": "获取字符串 'Python' 的第一个字符和最后一个字符。",
+      "expected_concept": "字符串索引 [0], [-1]"
+    },
+    {
+      "id": "Q012",
+      "tag": "字符串操作",
+      "difficulty": "Easy",
+      "description": "提取字符串 'Hello World' 中的 'World'。",
+      "expected_concept": "字符串切片"
+    },
+    {
+      "id": "Q013",
+      "tag": "字符串操作",
+      "difficulty": "Easy",
+      "description": "将字符串 'apple,banana,cherry' 按逗号分割成列表。",
+      "expected_concept": "split() 方法"
+    },
+    {
+      "id": "Q014",
+      "tag": "字符串操作",
+      "difficulty": "Easy",
+      "description": "将列表 ['A', 'B', 'C'] 用连字符 '-' 连接成一个字符串。",
+      "expected_concept": "join() 方法"
+    },
+    {
+      "id": "Q015",
+      "tag": "字符串操作",
+      "difficulty": "Easy",
+      "description": "去除字符串 '  hello  ' 两端的空格。",
+      "expected_concept": "strip() 方法"
+    },
+    {
+      "id": "Q016",
+      "tag": "字符串操作",
+      "difficulty": "Easy",
+      "description": "将字符串中的所有小写字母转换为大写。",
+      "expected_concept": "upper() 方法"
+    },
+    {
+      "id": "Q017",
+      "tag": "字符串操作",
+      "difficulty": "Easy",
+      "description": "统计字符串 'mississippi' 中字母 's' 出现的次数。",
+      "expected_concept": "count() 方法"
+    },
+    {
+      "id": "Q018",
+      "tag": "字符串操作",
+      "difficulty": "Medium",
+      "description": "将字符串 'I love Java' 中的 'Java' 替换为 'Python'。",
+      "expected_concept": "replace() 方法"
+    },
+    {
+      "id": "Q019",
+      "tag": "字符串操作",
+      "difficulty": "Medium",
+      "description": "判断字符串 'start.py' 是否以 '.py' 结尾。",
+      "expected_concept": "endswith() 方法"
+    },
+    {
+      "id": "Q020",
+      "tag": "字符串操作",
+      "difficulty": "Medium",
+      "description": "使用 f-string 格式化输出：'My name is [name], I am [age] years old.'",
+      "expected_concept": "f-string 格式化"
+    },
+    {
+      "id": "Q021",
+      "tag": "列表与元组",
+      "difficulty": "Easy",
+      "description": "在列表 [1, 2, 3] 末尾添加数字 4。",
+      "expected_concept": "append() 方法"
+    },
+    {
+      "id": "Q022",
+      "tag": "列表与元组",
+      "difficulty": "Easy",
+      "description": "将列表 [4, 5] 中的所有元素合并到列表 [1, 2, 3] 中。",
+      "expected_concept": "extend() 方法或 + 运算符"
+    },
+    {
+      "id": "Q023",
+      "tag": "列表与元组",
+      "difficulty": "Medium",
+      "description": "在列表 [1, 3, 4] 的索引 1 处插入数字 2。",
+      "expected_concept": "insert() 方法"
+    },
+    {
+      "id": "Q024",
+      "tag": "列表与元组",
+      "difficulty": "Medium",
+      "description": "移除列表中的第一个值为 2 的元素。",
+      "expected_concept": "remove() 方法"
+    },
+    {
+      "id": "Q025",
+      "tag": "列表与元组",
+      "difficulty": "Medium",
+      "description": "弹出并获取列表的最后一个元素。",
+      "expected_concept": "pop() 方法"
+    },
+    {
+      "id": "Q026",
+      "tag": "列表与元组",
+      "difficulty": "Medium",
+      "description": "反转列表 [1, 2, 3, 4, 5] 的顺序。",
+      "expected_concept": "reverse() 方法或切片 [::-1]"
+    },
+    {
+      "id": "Q027",
+      "tag": "列表与元组",
+      "difficulty": "Medium",
+      "description": "对列表 [3, 1, 4, 1, 5] 进行升序排序。",
+      "expected_concept": "sort() 方法或 sorted() 函数"
+    },
+    {
+      "id": "Q028",
+      "tag": "列表与元组",
+      "difficulty": "Medium",
+      "description": "计算列表中所有数字的绝对值总和。",
+      "expected_concept": "sum() 与内置函数综合应用"
+    },
+    {
+      "id": "Q029",
+      "tag": "列表与元组",
+      "difficulty": "Medium",
+      "description": "找出列表中最大和最小的元素。",
+      "expected_concept": "max() 和 min() 函数"
+    },
+    {
+      "id": "Q030",
+      "tag": "列表与元组",
+      "difficulty": "Medium",
+      "description": "定义一个包含单个元素 1 的元组。",
+      "expected_concept": "单元素元组语法 (1,)"
+    },
+    {
+      "id": "Q031",
+      "tag": "字典与集合",
+      "difficulty": "Easy",
+      "description": "创建一个空字典，并添加键值对 'name': 'Alice'。",
+      "expected_concept": "字典基本赋值"
+    },
+    {
+      "id": "Q032",
+      "tag": "字典与集合",
+      "difficulty": "Easy",
+      "description": "安全地从字典中获取键 'age' 的值，如果不存在则返回 0。",
+      "expected_concept": "get() 方法"
+    },
+    {
+      "id": "Q033",
+      "tag": "字典与集合",
+      "difficulty": "Medium",
+      "description": "删除字典中键为 'score' 的键值对。",
+      "expected_concept": "del 关键字或 pop() 方法"
+    },
+    {
+      "id": "Q034",
+      "tag": "字典与集合",
+      "difficulty": "Medium",
+      "description": "检查字典中是否存在键 'email'。",
+      "expected_concept": "in 关键字"
+    },
+    {
+      "id": "Q035",
+      "tag": "字典与集合",
+      "difficulty": "Medium",
+      "description": "获取字典中所有的键，并转换为列表。",
+      "expected_concept": "keys() 方法"
+    },
+    {
+      "id": "Q036",
+      "tag": "字典与集合",
+      "difficulty": "Medium",
+      "description": "获取字典中所有的值，并转换为列表。",
+      "expected_concept": "values() 方法"
+    },
+    {
+      "id": "Q037",
+      "tag": "字典与集合",
+      "difficulty": "Easy",
+      "description": "创建一个集合，包含元素 1, 2, 3，并向其中添加元素 4。",
+      "expected_concept": "add() 方法"
+    },
+    {
+      "id": "Q038",
+      "tag": "字典与集合",
+      "difficulty": "Medium",
+      "description": "求两个集合 {1, 2, 3} 和 {2, 3, 4} 的交集。",
+      "expected_concept": "交集运算符 & 或 intersection()"
+    },
+    {
+      "id": "Q039",
+      "tag": "字典与集合",
+      "difficulty": "Medium",
+      "description": "求两个集合的并集。",
+      "expected_concept": "并集运算符 | 或 union()"
+    },
+    {
+      "id": "Q040",
+      "tag": "字典与集合",
+      "difficulty": "Medium",
+      "description": "利用集合去除列表 [1, 2, 2, 3, 3, 4] 中的重复元素。",
+      "expected_concept": "set() 去重特性"
+    },
+    {
+      "id": "Q041",
+      "tag": "条件判断",
+      "difficulty": "Easy",
+      "description": "编写条件判断：如果 a 大于 b，则输出 'a is greater'。",
+      "expected_concept": "if 语句"
+    },
+    {
+      "id": "Q042",
+      "tag": "条件判断",
+      "difficulty": "Easy",
+      "description": "判断一个整数 x 是否为偶数。",
+      "expected_concept": "取模运算符 %"
+    },
+    {
+      "id": "Q043",
+      "tag": "条件判断",
+      "difficulty": "Medium",
+      "description": "判断年份 year 是否为闰年。",
+      "expected_concept": "复合逻辑 (year%4==0 and year%100!=0) or year%400==0"
+    },
+    {
+      "id": "Q044",
+      "tag": "条件判断",
+      "difficulty": "Medium",
+      "description": "根据分数 score 返回等级：>=90为A，>=80为B，其余为C。",
+      "expected_concept": "if...elif...else 结构"
+    },
+    {
+      "id": "Q045",
+      "tag": "条件判断",
+      "difficulty": "Hard",
+      "description": "判断一个点 (x, y) 是否在以原点为圆心，半径为 5 的圆内。",
+      "expected_concept": "勾股定理与条件判断结合"
+    },
+    {
+      "id": "Q046",
+      "tag": "条件判断",
+      "difficulty": "Medium",
+      "description": "使用三元运算符，如果 x > 0 则 y = 1，否则 y = -1。",
+      "expected_concept": "三元表达式 value_if_true if condition else value_if_false"
+    },
+    {
+      "id": "Q047",
+      "tag": "条件判断",
+      "difficulty": "Medium",
+      "description": "检查一个变量 val 是否为 None。",
+      "expected_concept": "is None 用法"
+    },
+    {
+      "id": "Q048",
+      "tag": "条件判断",
+      "difficulty": "Medium",
+      "description": "判断列表是否为空。",
+      "expected_concept": "隐式布尔值 (if not lst:)"
+    },
+    {
+      "id": "Q049",
+      "tag": "条件判断",
+      "difficulty": "Hard",
+      "description": "判断三个边长 a, b, c 能否构成一个三角形。",
+      "expected_concept": "两边之和大于第三边"
+    },
+    {
+      "id": "Q050",
+      "tag": "条件判断",
+      "difficulty": "Medium",
+      "description": "判断一个字符 char 是否为英文字母。",
+      "expected_concept": "isalpha() 方法"
+    },
+    {
+      "id": "Q051",
+      "tag": "循环结构",
+      "difficulty": "Easy",
+      "description": "使用 for 循环打印 0 到 9 的数字。",
+      "expected_concept": "for 循环与 range()"
+    },
+    {
+      "id": "Q052",
+      "tag": "循环结构",
+      "difficulty": "Medium",
+      "description": "使用 while 循环计算 1 到 100 的累加和。",
+      "expected_concept": "while 循环与状态更新"
+    },
+    {
+      "id": "Q053",
+      "tag": "循环结构",
+      "difficulty": "Medium",
+      "description": "遍历列表 ['apple', 'banana', 'cherry'] 并同时获取索引和元素。",
+      "expected_concept": "enumerate() 函数"
+    },
+    {
+      "id": "Q054",
+      "tag": "循环结构",
+      "difficulty": "Medium",
+      "description": "同时遍历两个等长列表 names 和 scores。",
+      "expected_concept": "zip() 函数"
+    },
+    {
+      "id": "Q055",
+      "tag": "循环结构",
+      "difficulty": "Medium",
+      "description": "在循环中，当遇到数字 5 时，提前终止整个循环。",
+      "expected_concept": "break 语句"
+    },
+    {
+      "id": "Q056",
+      "tag": "循环结构",
+      "difficulty": "Medium",
+      "description": "在循环中，当遇到偶数时，跳过当前迭代，继续下一次循环。",
+      "expected_concept": "continue 语句"
+    },
+    {
+      "id": "Q057",
+      "tag": "循环结构",
+      "difficulty": "Hard",
+      "description": "使用嵌套循环打印一个 3x3 的星号 '*' 矩阵。",
+      "expected_concept": "嵌套循环 (Nested loops)"
+    },
+    {
+      "id": "Q058",
+      "tag": "循环结构",
+      "difficulty": "Hard",
+      "description": "遍历字典，打印出所有 '值' 大于 10 的 '键'。",
+      "expected_concept": "字典 items() 遍历与条件过滤"
+    },
+    {
+      "id": "Q059",
+      "tag": "循环结构",
+      "difficulty": "Hard",
+      "description": "逆序打印 10 到 1 的数字。",
+      "expected_concept": "range(10, 0, -1)"
+    },
+    {
+      "id": "Q060",
+      "tag": "循环结构",
+      "difficulty": "Hard",
+      "description": "编写一个 while 循环，直到用户输入 'quit' 才停止接受输入。",
+      "expected_concept": "无限循环与 input() 交互"
+    },
+    {
+      "id": "Q061",
+      "tag": "推导式",
+      "difficulty": "Medium",
+      "description": "使用列表推导式生成 1 到 10 的平方数列表。",
+      "expected_concept": "列表推导式基础"
+    },
+    {
+      "id": "Q062",
+      "tag": "推导式",
+      "difficulty": "Hard",
+      "description": "使用列表推导式，从列表 lst 中筛选出所有的偶数。",
+      "expected_concept": "带 if 条件的列表推导式"
+    },
+    {
+      "id": "Q063",
+      "tag": "推导式",
+      "difficulty": "Hard",
+      "description": "使用字典推导式，将列表 ['a', 'b', 'c'] 转换为字典 {'a': 0, 'b': 1, 'c': 2}。",
+      "expected_concept": "字典推导式与 enumerate"
+    },
+    {
+      "id": "Q064",
+      "tag": "推导式",
+      "difficulty": "Hard",
+      "description": "使用列表推导式展平一个二维列表矩阵 matrix。",
+      "expected_concept": "嵌套列表推导式"
+    },
+    {
+      "id": "Q065",
+      "tag": "推导式",
+      "difficulty": "Hard",
+      "description": "使用生成器表达式计算 1 到 100 偶数的平方和。",
+      "expected_concept": "生成器表达式 (Generator Expression)"
+    },
+    {
+      "id": "Q066",
+      "tag": "函数基础",
+      "difficulty": "Easy",
+      "description": "定义一个函数 greet(name)，返回 'Hello, ' + name。",
+      "expected_concept": "函数定义与 return"
+    },
+    {
+      "id": "Q067",
+      "tag": "函数基础",
+      "difficulty": "Medium",
+      "description": "定义一个函数，接收两个参数并返回它们的商和余数。",
+      "expected_concept": "返回多个值 (元组)"
+    },
+    {
+      "id": "Q068",
+      "tag": "函数基础",
+      "difficulty": "Medium",
+      "description": "为函数参数设置默认值，使得缺省调用时变量 power 为 2。",
+      "expected_concept": "默认参数"
+    },
+    {
+      "id": "Q069",
+      "tag": "函数基础",
+      "difficulty": "Hard",
+      "description": "编写一个函数，接收任意数量的位置参数并返回它们的总和。",
+      "expected_concept": "可变位置参数 *args"
+    },
+    {
+      "id": "Q070",
+      "tag": "函数基础",
+      "difficulty": "Hard",
+      "description": "编写一个函数，接收任意数量的关键字参数并打印它们的键和值。",
+      "expected_concept": "可变关键字参数 **kwargs"
+    },
+    {
+      "id": "Q071",
+      "tag": "作用域与高级函数",
+      "difficulty": "Medium",
+      "description": "在函数内部修改全局变量 count 的值。",
+      "expected_concept": "global 关键字"
+    },
+    {
+      "id": "Q072",
+      "tag": "作用域与高级函数",
+      "difficulty": "Medium",
+      "description": "编写一个匿名函数 (lambda) 计算两个数的乘积。",
+      "expected_concept": "lambda 表达式"
+    },
+    {
+      "id": "Q073",
+      "tag": "作用域与高级函数",
+      "difficulty": "Hard",
+      "description": "使用 map() 将列表中的每个字符串转换为整数。",
+      "expected_concept": "map() 函数应用"
+    },
+    {
+      "id": "Q074",
+      "tag": "作用域与高级函数",
+      "difficulty": "Hard",
+      "description": "使用 filter() 过滤出列表中的所有正数。",
+      "expected_concept": "filter() 函数应用"
+    },
+    {
+      "id": "Q075",
+      "tag": "作用域与高级函数",
+      "difficulty": "Hard",
+      "description": "修复默认参数陷阱：def add_item(item, lst=[]) 导致的列表共享问题。",
+      "expected_concept": "不可变对象作为默认参数 (None)"
+    },
+    {
+      "id": "Q076",
+      "tag": "异常处理",
+      "difficulty": "Medium",
+      "description": "捕获整数除以零引发的异常。",
+      "expected_concept": "try...except ZeroDivisionError"
+    },
+    {
+      "id": "Q077",
+      "tag": "异常处理",
+      "difficulty": "Medium",
+      "description": "捕获尝试将非数字字符串转换为整数时的异常。",
+      "expected_concept": "try...except ValueError"
+    },
+    {
+      "id": "Q078",
+      "tag": "异常处理",
+      "difficulty": "Hard",
+      "description": "在 try 块无论是否发生异常的情况下，都确保执行一段清理代码（如关闭文件）。",
+      "expected_concept": "finally 子句"
+    },
+    {
+      "id": "Q079",
+      "tag": "异常处理",
+      "difficulty": "Hard",
+      "description": "主动抛出一个包含自定义错误信息的 ValueError 异常。",
+      "expected_concept": "raise 关键字"
+    },
+    {
+      "id": "Q080",
+      "tag": "文件操作",
+      "difficulty": "Medium",
+      "description": "使用上下文管理器安全地打开文件 'data.txt' 并读取所有内容。",
+      "expected_concept": "with open() as f:"
+    },
+    {
+      "id": "Q081",
+      "tag": "面向对象基础",
+      "difficulty": "Medium",
+      "description": "定义一个简单的 Dog 类，包含属性 name 和方法 bark()。",
+      "expected_concept": "类定义与实例化"
+    },
+    {
+      "id": "Q082",
+      "tag": "面向对象基础",
+      "difficulty": "Medium",
+      "description": "在类中编写初始化方法，接收参数并赋给实例属性。",
+      "expected_concept": "__init__ 方法与 self"
+    },
+    {
+      "id": "Q083",
+      "tag": "面向对象基础",
+      "difficulty": "Hard",
+      "description": "定义一个 Puppy 类，继承自 Dog 类。",
+      "expected_concept": "类的继承"
+    },
+    {
+      "id": "Q084",
+      "tag": "面向对象基础",
+      "difficulty": "Hard",
+      "description": "在子类中调用父类的初始化方法。",
+      "expected_concept": "super() 函数"
+    },
+    {
+      "id": "Q085",
+      "tag": "面向对象基础",
+      "difficulty": "Hard",
+      "description": "定义一个返回对象字符串表示的魔术方法，供 print() 打印使用。",
+      "expected_concept": "__str__ 魔术方法"
+    },
+    {
+      "id": "Q086",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Medium",
+      "description": "编写程序计算给定正整数的阶乘 (非递归写法)。",
+      "expected_concept": "累乘逻辑"
+    },
+    {
+      "id": "Q087",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "编写递归函数计算斐波那契数列的第 n 项。",
+      "expected_concept": "递归与基线条件"
+    },
+    {
+      "id": "Q088",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "判断一个字符串是否为回文串（正读和反读都一样）。",
+      "expected_concept": "双指针或切片 s == s[::-1]"
+    },
+    {
+      "id": "Q089",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Medium",
+      "description": "实现线性查找：在列表中查找目标值，返回其索引，找不到返回 -1。",
+      "expected_concept": "线性遍历比较"
+    },
+    {
+      "id": "Q090",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "实现二分查找算法：在有序列表中查找目标值。",
+      "expected_concept": "二分查找 (Binary Search)"
+    },
+    {
+      "id": "Q091",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "编写冒泡排序算法，对列表进行升序排序。",
+      "expected_concept": "冒泡排序 (Bubble Sort)"
+    },
+    {
+      "id": "Q092",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "找出列表中出现次数最多的元素。",
+      "expected_concept": "哈希表/字典计数"
+    },
+    {
+      "id": "Q093",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "判断一个正整数是否为素数（质数）。",
+      "expected_concept": "素数判定算法优化 (只需遍历到平方根)"
+    },
+    {
+      "id": "Q094",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "两数之和：给定一个列表和一个目标值，返回加和等于目标值的两个元素的索引。",
+      "expected_concept": "哈希表应用 (Two Sum)"
+    },
+    {
+      "id": "Q095",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Medium",
+      "description": "求两个正整数的最大公约数 (GCD)。",
+      "expected_concept": "辗转相除法"
+    },
+    {
+      "id": "Q096",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "将一个十进制整数转换为二进制字符串。",
+      "expected_concept": "bin() 或 不断除2取余"
+    },
+    {
+      "id": "Q097",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "统计一段英文文本中各个单词的出现频率。",
+      "expected_concept": "字符串分割与字典计数"
+    },
+    {
+      "id": "Q098",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "寻找列表中第二大的数字，且不能使用内置的 sort() 方法。",
+      "expected_concept": "一次遍历维护两个最大值"
+    },
+    {
+      "id": "Q099",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "给定一个由括号组成的字符串 '()[]{}'，判断括号是否闭合合法。",
+      "expected_concept": "栈 (Stack) 的应用"
+    },
+    {
+      "id": "Q100",
+      "tag": "基础算法与逻辑",
+      "difficulty": "Hard",
+      "description": "合并两个有序列表为一个新的有序列表。",
+      "expected_concept": "双指针合并"
+    }
+  ],
+  "topics": {
+    "变量与基本类型": {
+      "total_exercises": 1,
+      "correct_count": 1,
+      "accuracy": 1.0,
+      "avg_time_spent": 30.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 5.0,
+      "note_count": 1,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 990
+    },
+    "条件判断": {
+      "total_exercises": 2,
+      "correct_count": 1,
+      "accuracy": 0.5,
+      "avg_time_spent": 32.5,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 4.0,
+      "note_count": 1,
+      "has_code_snippets": true,
+      "error_count": 1,
+      "total_error_repeats": 1,
+      "unresolved_errors": [],
+      "days_since_last_activity": 990
+    },
+    "For循环与range": {
+      "total_exercises": 2,
+      "correct_count": 1,
+      "accuracy": 0.5,
+      "avg_time_spent": 37.5,
+      "hint_usage_rate": 0.5,
+      "self_rated_understanding": 3.0,
+      "note_count": 1,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 1,
+      "unresolved_errors": [],
+      "days_since_last_activity": 989
+    },
+    "列表与索引": {
+      "total_exercises": 1,
+      "correct_count": 1,
+      "accuracy": 1.0,
+      "avg_time_spent": 25.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 5.0,
+      "note_count": 1,
+      "has_code_snippets": true,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 989
+    },
+    "列表推导式 (List Comprehension)": {
+      "total_exercises": 0,
+      "correct_count": 0,
+      "accuracy": 0,
+      "avg_time_spent": 0,
+      "hint_usage_rate": 0,
+      "self_rated_understanding": 4.0,
+      "note_count": 1,
+      "has_code_snippets": true,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 988
+    },
+    "函数基础": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 90.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 4.0,
+      "note_count": 1,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 2,
+      "unresolved_errors": [
+        {
+          "error_id": "ERR_004",
+          "timestamp": "2023-10-04T18:40:05+00:00",
+          "category": "概念混淆 (Conceptual Confusion)",
+          "specific_issue": "混淆了 print (输出到终端) 和 return (函数返回值)。",
+          "review_status": "unresolved",
+          "repeat_count": 2
+        }
+      ],
+      "days_since_last_activity": 987
+    },
+    "变量作用域 (Scope)": {
+      "total_exercises": 0,
+      "correct_count": 0,
+      "accuracy": 0,
+      "avg_time_spent": 0,
+      "hint_usage_rate": 0,
+      "self_rated_understanding": 2.0,
+      "note_count": 1,
+      "has_code_snippets": true,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 987
+    },
+    "默认参数陷阱": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 60.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 1.0,
+      "note_count": 1,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 2,
+      "unresolved_errors": [],
+      "days_since_last_activity": 986
+    },
+    "字典 (Dictionary)": {
+      "total_exercises": 0,
+      "correct_count": 0,
+      "accuracy": 0,
+      "avg_time_spent": 0,
+      "hint_usage_rate": 0,
+      "self_rated_understanding": 4.0,
+      "note_count": 1,
+      "has_code_snippets": true,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 985
+    },
+    "遍历字典": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 40.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 4.0,
+      "note_count": 1,
+      "has_code_snippets": true,
+      "error_count": 1,
+      "total_error_repeats": 2,
+      "unresolved_errors": [
+        {
+          "error_id": "ERR_008",
+          "timestamp": "2023-10-06T20:00:05+00:00",
+          "category": "概念混淆 (Conceptual Confusion)",
+          "specific_issue": "for k in dict 默认遍历的是键(keys)，学生误以为是遍历值(values)。",
+          "review_status": "unresolved",
+          "repeat_count": 2
+        }
+      ],
+      "days_since_last_activity": 985
+    },
+    "While循环": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 150.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 5.0,
+      "note_count": 1,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 1,
+      "unresolved_errors": [],
+      "days_since_last_activity": 983
+    },
+    "递归 (Recursion)": {
+      "total_exercises": 0,
+      "correct_count": 0,
+      "accuracy": 0,
+      "avg_time_spent": 0,
+      "hint_usage_rate": 0,
+      "self_rated_understanding": 2.0,
+      "note_count": 1,
+      "has_code_snippets": true,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 982
+    },
+    "字符串方法": {
+      "total_exercises": 1,
+      "correct_count": 1,
+      "accuracy": 1.0,
+      "avg_time_spent": 25.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 5.0,
+      "note_count": 1,
+      "has_code_snippets": true,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 981
+    },
+    "一边遍历一边删除": {
+      "total_exercises": 0,
+      "correct_count": 0,
+      "accuracy": 0,
+      "avg_time_spent": 0,
+      "hint_usage_rate": 0,
+      "self_rated_understanding": 3.0,
+      "note_count": 1,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 979
+    },
+    "Return vs Print": {
+      "total_exercises": 0,
+      "correct_count": 0,
+      "accuracy": 0,
+      "avg_time_spent": 0,
+      "hint_usage_rate": 0,
+      "self_rated_understanding": 4.0,
+      "note_count": 1,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 976
+    },
+    "列表推导式": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 120.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 2,
+      "unresolved_errors": [
+        {
+          "error_id": "ERR_003",
+          "timestamp": "2023-10-03T20:30:05+00:00",
+          "category": "逻辑错误 (Logic Error)",
+          "specific_issue": "求余运算符 '%' 理解偏差：偶数应为 '% 2 == 0'，写成了 '% 2 == 1'。",
+          "review_status": "unresolved",
+          "repeat_count": 2
+        }
+      ],
+      "days_since_last_activity": 988
+    },
+    "变量作用域": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 180.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 2,
+      "unresolved_errors": [
+        {
+          "error_id": "ERR_005",
+          "timestamp": "2023-10-04T19:20:05+00:00",
+          "category": "作用域错误 (Scope Error)",
+          "specific_issue": "未在函数内声明 'global count' 就尝试修改全局变量，导致 UnboundLocalError。",
+          "review_status": "unresolved",
+          "repeat_count": 2
+        }
+      ],
+      "days_since_last_activity": 987
+    },
+    "字典访问": {
+      "total_exercises": 2,
+      "correct_count": 1,
+      "accuracy": 0.5,
+      "avg_time_spent": 40.0,
+      "hint_usage_rate": 0.5,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 1,
+      "unresolved_errors": [],
+      "days_since_last_activity": 985
+    },
+    "递归": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 210.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 2,
+      "unresolved_errors": [
+        {
+          "error_id": "ERR_010",
+          "timestamp": "2023-10-09T18:50:05+00:00",
+          "category": "逻辑错误 (Logic Error)",
+          "specific_issue": "编写递归函数时忘记写基线条件 (Base Case)，导致 RecursionError。",
+          "review_status": "unresolved",
+          "repeat_count": 2
+        }
+      ],
+      "days_since_last_activity": 982
+    },
+    "列表操作": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 180.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 2,
+      "unresolved_errors": [],
+      "days_since_last_activity": 979
+    },
+    "函数基础综合": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 45.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 1,
+      "total_error_repeats": 3,
+      "unresolved_errors": [
+        {
+          "error_id": "ERR_012",
+          "timestamp": "2023-10-15T19:20:05+00:00",
+          "category": "概念混淆 (Conceptual Confusion)",
+          "specific_issue": "（重复错误 ERR_004）再次将 print 和 return 混淆。自认为掌握，实际并未理解。",
+          "review_status": "unresolved",
+          "repeat_count": 3
+        }
+      ],
+      "days_since_last_activity": 976
+    },
+    "条件判断综合": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 60.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 975
+    },
+    "For循环与range综合": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 30.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 975
+    },
+    "变量作用域综合": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 90.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 973
+    },
+    "默认参数陷阱综合": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 40.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 973
+    },
+    "字典遍历综合": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 30.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 971
+    },
+    "递归综合": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 120.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 970
+    },
+    "列表操作综合": {
+      "total_exercises": 1,
+      "correct_count": 0,
+      "accuracy": 0.0,
+      "avg_time_spent": 100.0,
+      "hint_usage_rate": 0.0,
+      "self_rated_understanding": 0,
+      "note_count": 0,
+      "has_code_snippets": false,
+      "error_count": 0,
+      "total_error_repeats": 0,
+      "unresolved_errors": [],
+      "days_since_last_activity": 969
+    }
+  },
+  "summary": {
+    "overall_assessment": "该学生在Python编程基础中表现不均衡，简单概念掌握较好，但函数、作用域、递归等进阶概念存在明显薄弱环节。",
+    "strong_topics": [
+      "变量与基本类型",
+      "列表与索引",
+      "字符串方法"
+    ],
+    "weak_topics": [
+      "变量作用域",
+      "默认参数陷阱",
+      "递归",
+      "列表推导式",
+      "列表操作"
+    ],
+    "risk_signals": [
+      "print/return混淆在多个主题中重复出现（ERR_004, ERR_012），表明核心概念未真正理解",
+      "递归函数缺少基线条件，可能对递归思维整体理解不足",
+      "默认参数陷阱两次都未能正确修复，属于深层认知盲区"
+    ],
+    "learning_style_observation": "学生属于passive_reader类型，笔记数量多于练习数量，倾向于阅读而非实践。建议增加动手编码机会。"
+  }
+}

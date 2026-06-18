@@ -24,8 +24,8 @@ class BaseAgent:
     def handle_message(self, msg):
         raise NotImplementedError
 
-    def send(self, topic, payload, msg_type="data"):
-        msg = Message(sender=self.name, topic=topic, payload=payload, msg_type=msg_type)
+    def send(self, topic, payload, msg_type="data", **metadata):
+        msg = Message(sender=self.name, topic=topic, payload=payload, msg_type=msg_type, **metadata)
         self.bus.publish(msg)
 
     def write_memory(self, key, value):

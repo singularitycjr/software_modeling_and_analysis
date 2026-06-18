@@ -4,27 +4,28 @@ Message Bus for inter-agent communication.
 Agents publish messages to topics; other agents subscribe and receive them.
 Each message carries a sender, topic, payload, and timestamp.
 """
-import json
-import time
 from datetime import datetime
 
 
 class Message:
-    def __init__(self, sender, topic, payload, msg_type="data"):
+    def __init__(self, sender, topic, payload, msg_type="data", **metadata):
         self.sender = sender
         self.topic = topic
         self.payload = payload
         self.msg_type = msg_type
         self.timestamp = datetime.now().isoformat()
+        self.metadata = metadata
 
     def to_dict(self):
-        return {
+        entry = {
             "sender": self.sender,
             "topic": self.topic,
             "payload": self.payload,
             "msg_type": self.msg_type,
             "timestamp": self.timestamp,
         }
+        entry.update({k: v for k, v in self.metadata.items() if v is not None})
+        return entry
 
 
 class MessageBus:

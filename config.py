@@ -5,7 +5,8 @@ INPUT_DIR = os.path.join(BASE_DIR, "input")
 OUTPUT_DIR = os.path.join(BASE_DIR, "output")
 
 # ========== DeepSeek API Configuration ==========
-DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY", "sk-e75e17b85a8a4fd8a73c90cb5a8674ee")
+# Keep credentials outside source control. Experiments use SIMULATION_MODE=true.
+DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY", "")
 DEEPSEEK_BASE_URL = "https://api.deepseek.com/v1"
 DEEPSEEK_MODEL = "deepseek-v4-pro"
 

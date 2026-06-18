@@ -1,0 +1,205 @@
+[
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "started",
+      "stage": "TraceAnalyzer"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:20.560997"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "data_loaded",
+      "stage": "TraceAnalyzer",
+      "notes": 15,
+      "exercises": 25,
+      "errors": 12
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:20.561258"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "parsed",
+      "stage": "TraceAnalyzer",
+      "topics_found": 28
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:20.561316"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "index_built",
+      "stage": "TraceAnalyzer",
+      "student_id": "STU_2023001"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:20.561547"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "llm_summary_done",
+      "stage": "TraceAnalyzer"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:20.866800"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "patterns_detected",
+      "stage": "TraceAnalyzer",
+      "pattern_count": 3
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:20.866901"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "completed",
+      "stage": "TraceAnalyzer"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:20.866908"
+  },
+  {
+    "sender": "GapDetector",
+    "topic": "system.log",
+    "payload": {
+      "status": "started",
+      "stage": "GapDetector"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:20.869062"
+  },
+  {
+    "sender": "GapDetector",
+    "topic": "system.log",
+    "payload": {
+      "status": "rule_gaps_found",
+      "stage": "GapDetector",
+      "count": 28
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:20.869148"
+  },
+  {
+    "sender": "GapDetector",
+    "topic": "system.log",
+    "payload": {
+      "status": "llm_gap_done",
+      "stage": "GapDetector"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:21.172146"
+  },
+  {
+    "sender": "GapDetector",
+    "topic": "system.log",
+    "payload": {
+      "status": "completed",
+      "stage": "GapDetector"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:21.172169"
+  },
+  {
+    "sender": "Evaluator",
+    "topic": "system.log",
+    "payload": {
+      "status": "evaluating_gaps",
+      "stage": "Evaluator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:21.172189"
+  },
+  {
+    "sender": "Evaluator",
+    "topic": "system.log",
+    "payload": {
+      "status": "gap_evaluation_done",
+      "stage": "Evaluator",
+      "score": 8,
+      "approved": true
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:21.474544"
+  },
+  {
+    "sender": "NudgeGenerator",
+    "topic": "system.log",
+    "payload": {
+      "status": "started",
+      "stage": "NudgeGenerator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:21.479107"
+  },
+  {
+    "sender": "NudgeGenerator",
+    "topic": "system.log",
+    "payload": {
+      "status": "questions_selected",
+      "stage": "NudgeGenerator",
+      "count": 25,
+      "confirmed_only": false
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:21.479443"
+  },
+  {
+    "sender": "NudgeGenerator",
+    "topic": "system.log",
+    "payload": {
+      "status": "nudges_generated",
+      "stage": "NudgeGenerator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:21.781322"
+  },
+  {
+    "sender": "NudgeGenerator",
+    "topic": "system.log",
+    "payload": {
+      "status": "completed",
+      "stage": "NudgeGenerator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:21.781341"
+  },
+  {
+    "sender": "Evaluator",
+    "topic": "system.log",
+    "payload": {
+      "status": "evaluating_nudges",
+      "stage": "Evaluator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:21.781366"
+  },
+  {
+    "sender": "Evaluator",
+    "topic": "system.log",
+    "payload": {
+      "status": "nudge_evaluation_done",
+      "stage": "Evaluator",
+      "score": 8,
+      "approved": true
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.086880"
+  }
+]

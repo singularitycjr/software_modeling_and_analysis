@@ -1,0 +1,36 @@
+[
+  {
+    "mode": "legacy",
+    "output_dir": "/Users/xjlvel/Documents/Lessons/软件建模与分析/T14-Assignment7/software_modeling_and_analysis/experiments/orchestrator_subagent_comparison/legacy",
+    "confirmed_gap_count": 6,
+    "selected_gap_batches": 25,
+    "selected_question_count": 75,
+    "unique_selected_question_count": 34,
+    "generated_nudge_count": 6,
+    "total_messages": 19,
+    "task_dispatch_events": 0,
+    "state_commit_events": 0,
+    "worker_to_worker_messages": 0,
+    "gap_score": 8,
+    "nudge_score": 8,
+    "nudge_selection_source": "rule_based_gaps",
+    "star_topology_enforced": false
+  },
+  {
+    "mode": "optimized",
+    "output_dir": "/Users/xjlvel/Documents/Lessons/软件建模与分析/T14-Assignment7/software_modeling_and_analysis/experiments/orchestrator_subagent_comparison/optimized",
+    "confirmed_gap_count": 6,
+    "selected_gap_batches": 6,
+    "selected_question_count": 18,
+    "unique_selected_question_count": 15,
+    "generated_nudge_count": 6,
+    "total_messages": 29,
+    "task_dispatch_events": 5,
+    "state_commit_events": 5,
+    "worker_to_worker_messages": 0,
+    "gap_score": 8,
+    "nudge_score": 8,
+    "nudge_selection_source": "confirmed_gaps",
+    "star_topology_enforced": true
+  }
+]

@@ -2,9 +2,13 @@ import json
 import os
 import time
 from datetime import datetime
-from openai import OpenAI
 from config import (DEEPSEEK_API_KEY, DEEPSEEK_BASE_URL, DEEPSEEK_MODEL,
                     LLM_TEMPERATURE, LLM_TIMEOUT, SIMULATION_MODE)
+
+try:
+    from openai import OpenAI
+except ImportError:
+    OpenAI = None
 
 
 def load_json(filepath):
@@ -301,6 +305,8 @@ def call_llm(system_prompt, user_prompt):
 
     if not DEEPSEEK_API_KEY:
         raise ValueError("DEEPSEEK_API_KEY is not set.")
+    if OpenAI is None:
+        raise ImportError("The openai package is required when SIMULATION_MODE=false.")
 
     client = OpenAI(
         api_key=DEEPSEEK_API_KEY,

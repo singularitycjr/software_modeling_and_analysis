@@ -42,7 +42,7 @@ class NudgeGeneratorAgent(BaseAgent):
     def handle_message(self, msg):
         pass
 
-    def run(self):
+    def run(self, confirmed_only=False):
         self.send("system.log", {"status": "started", "stage": "NudgeGenerator"})
         gap_result = self.read_memory("gap_result")
         if not gap_result:
@@ -51,9 +51,9 @@ class NudgeGeneratorAgent(BaseAgent):
             return None
 
         # Step 1: Select questions
-        selected = self._select_questions(gap_result)
+        selected = self._select_questions(gap_result, confirmed_only=confirmed_only)
         self.send("system.log", {"status": "questions_selected", "stage": "NudgeGenerator",
-                                  "count": len(selected)})
+                                  "count": len(selected), "confirmed_only": confirmed_only})
 
         # Step 2: Generate nudges via LLM
         nudges = self._generate_nudges(gap_result, selected)
@@ -69,9 +69,11 @@ class NudgeGeneratorAgent(BaseAgent):
         self.send("system.log", {"status": "completed", "stage": "NudgeGenerator"})
         return result
 
-    def _select_questions(self, gap_result):
+    def _select_questions(self, gap_result, confirmed_only=False):
         question_bank = gap_result["student_index"]["question_bank"]
         rule_gaps = gap_result["rule_based_gaps"]
+        if confirmed_only:
+            rule_gaps = self._confirmed_gap_selection_units(gap_result)
         selected = []
         for gap in rule_gaps:
             topic = gap["topic"]
@@ -91,6 +93,52 @@ class NudgeGeneratorAgent(BaseAgent):
                     "recommended_questions": chosen,
                 })
         return selected
+
+    def _confirmed_gap_selection_units(self, gap_result):
+        confirmed = gap_result.get("gap_report", {}).get("confirmed_gaps", [])
+        rule_gaps = gap_result.get("rule_based_gaps", [])
+        units = []
+        for gap in confirmed:
+            topic = gap.get("topic", "")
+            matched_rule = self._find_matching_rule_gap(topic, rule_gaps)
+            selection_topic = matched_rule.get("topic", topic)
+            severity = gap.get("severity", "medium")
+            units.append({
+                "topic": selection_topic,
+                "confirmed_topic": topic,
+                "flags": matched_rule.get("flags", [{
+                    "type": gap.get("gap_type", "confirmed_gap"),
+                    "severity": severity if severity in {"high", "medium", "low"} else "high",
+                }]),
+                "stats": matched_rule.get("stats", {}),
+            })
+        return units
+
+    def _find_matching_rule_gap(self, confirmed_topic, rule_gaps):
+        normalized = self._normalize_topic(confirmed_topic)
+        for gap in rule_gaps:
+            if self._normalize_topic(gap.get("topic", "")) == normalized:
+                return gap
+        for gap in rule_gaps:
+            rule_topic = self._normalize_topic(gap.get("topic", ""))
+            if rule_topic and (rule_topic in normalized or normalized in rule_topic):
+                return gap
+        return {}
+
+    def _normalize_topic(self, topic):
+        normalized = (topic or "").replace(" ", "").replace("—", "").replace("-", "").replace("(", "").replace(")", "").lower()
+        replacements = {
+            "scope": "变量作用域",
+            "recursion": "递归",
+            "dictionary": "字典",
+            "returnvsprint": "函数基础",
+            "print/return混淆": "函数基础",
+            "函数基础print/return混淆": "函数基础",
+        }
+        for key, value in replacements.items():
+            if key in normalized:
+                return value
+        return normalized
 
     def _generate_nudges(self, gap_result, selected_questions):
         try:
@@ -126,11 +174,11 @@ class NudgeGeneratorAgent(BaseAgent):
                 lines.append(f"    Concept: {q['expected_concept']}")
         return "\n".join(lines)
 
-    def run_with_feedback(self, evaluator_feedback):
+    def run_with_feedback(self, evaluator_feedback, confirmed_only=False):
         """Regenerate nudges incorporating evaluator feedback."""
         self.send("system.log", {"status": "refining_with_feedback", "stage": "NudgeGenerator"})
         gap_result = self.read_memory("gap_result")
-        selected = self._select_questions(gap_result)
+        selected = self._select_questions(gap_result, confirmed_only=confirmed_only)
         nudges = self._generate_nudges_with_feedback(gap_result, selected, evaluator_feedback)
         result = {
             "selected_questions": selected, "gap_report": gap_result["gap_report"],

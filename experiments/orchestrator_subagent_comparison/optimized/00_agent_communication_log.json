@@ -1,0 +1,365 @@
+[
+  {
+    "sender": "HubOrchestrator",
+    "topic": "to.TraceAnalyzer",
+    "payload": {
+      "status": "dispatched",
+      "task_type": "trace_analysis",
+      "payload_ref": "raw_trace"
+    },
+    "msg_type": "task.dispatch",
+    "timestamp": "2026-06-18T11:51:22.090758",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "trace_analysis_1",
+    "correlation_id": "trace_analysis",
+    "attempt": 1,
+    "schema_version": "v1"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "started",
+      "stage": "TraceAnalyzer"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.090790"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "data_loaded",
+      "stage": "TraceAnalyzer",
+      "notes": 15,
+      "exercises": 25,
+      "errors": 12
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.091554"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "parsed",
+      "stage": "TraceAnalyzer",
+      "topics_found": 28
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.091734"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "index_built",
+      "stage": "TraceAnalyzer",
+      "student_id": "STU_2023001"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.092057"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "llm_summary_done",
+      "stage": "TraceAnalyzer"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.397618"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "patterns_detected",
+      "stage": "TraceAnalyzer",
+      "pattern_count": 3
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.397709"
+  },
+  {
+    "sender": "TraceAnalyzer",
+    "topic": "system.log",
+    "payload": {
+      "status": "completed",
+      "stage": "TraceAnalyzer"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.397715"
+  },
+  {
+    "sender": "HubOrchestrator",
+    "topic": "hub.state",
+    "payload": {
+      "status": "state_committed",
+      "key": "student_index",
+      "producer": "TraceAnalyzer"
+    },
+    "msg_type": "state.commit",
+    "timestamp": "2026-06-18T11:51:22.397751",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "commit_student_index_1",
+    "correlation_id": "student_index",
+    "attempt": 1,
+    "schema_version": "v1"
+  },
+  {
+    "sender": "HubOrchestrator",
+    "topic": "to.GapDetector",
+    "payload": {
+      "status": "dispatched",
+      "task_type": "gap_detection",
+      "payload_ref": "student_index"
+    },
+    "msg_type": "task.dispatch",
+    "timestamp": "2026-06-18T11:51:22.400240",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "gap_detection_1",
+    "correlation_id": "gap_detection",
+    "attempt": 1,
+    "schema_version": "v1"
+  },
+  {
+    "sender": "GapDetector",
+    "topic": "system.log",
+    "payload": {
+      "status": "started",
+      "stage": "GapDetector"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.400255"
+  },
+  {
+    "sender": "GapDetector",
+    "topic": "system.log",
+    "payload": {
+      "status": "rule_gaps_found",
+      "stage": "GapDetector",
+      "count": 28
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.400327"
+  },
+  {
+    "sender": "GapDetector",
+    "topic": "system.log",
+    "payload": {
+      "status": "llm_gap_done",
+      "stage": "GapDetector"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.705777"
+  },
+  {
+    "sender": "GapDetector",
+    "topic": "system.log",
+    "payload": {
+      "status": "completed",
+      "stage": "GapDetector"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.705811"
+  },
+  {
+    "sender": "HubOrchestrator",
+    "topic": "hub.state",
+    "payload": {
+      "status": "state_committed",
+      "key": "gap_result",
+      "producer": "GapDetector"
+    },
+    "msg_type": "state.commit",
+    "timestamp": "2026-06-18T11:51:22.705821",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "commit_gap_result_1",
+    "correlation_id": "gap_result",
+    "attempt": 1,
+    "schema_version": "v1"
+  },
+  {
+    "sender": "HubOrchestrator",
+    "topic": "to.Evaluator",
+    "payload": {
+      "status": "dispatched",
+      "task_type": "gap_quality_gate",
+      "payload_ref": "gap_result"
+    },
+    "msg_type": "task.dispatch",
+    "timestamp": "2026-06-18T11:51:22.705860",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "gap_quality_gate_1",
+    "correlation_id": "gap_quality_gate",
+    "attempt": 1,
+    "schema_version": "v1"
+  },
+  {
+    "sender": "Evaluator",
+    "topic": "system.log",
+    "payload": {
+      "status": "evaluating_gaps",
+      "stage": "Evaluator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:22.705869"
+  },
+  {
+    "sender": "Evaluator",
+    "topic": "system.log",
+    "payload": {
+      "status": "gap_evaluation_done",
+      "stage": "Evaluator",
+      "score": 8,
+      "approved": true
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:23.007067"
+  },
+  {
+    "sender": "HubOrchestrator",
+    "topic": "hub.state",
+    "payload": {
+      "status": "state_committed",
+      "key": "gap_evaluation",
+      "producer": "Evaluator"
+    },
+    "msg_type": "state.commit",
+    "timestamp": "2026-06-18T11:51:23.007127",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "commit_gap_evaluation_1",
+    "correlation_id": "gap_evaluation",
+    "attempt": 1,
+    "schema_version": "v1"
+  },
+  {
+    "sender": "HubOrchestrator",
+    "topic": "to.NudgeGenerator",
+    "payload": {
+      "status": "dispatched",
+      "task_type": "nudge_generation",
+      "payload_ref": "confirmed_gaps"
+    },
+    "msg_type": "task.dispatch",
+    "timestamp": "2026-06-18T11:51:23.012745",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "nudge_generation_1",
+    "correlation_id": "nudge_generation",
+    "attempt": 1,
+    "schema_version": "v1"
+  },
+  {
+    "sender": "NudgeGenerator",
+    "topic": "system.log",
+    "payload": {
+      "status": "started",
+      "stage": "NudgeGenerator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:23.012833"
+  },
+  {
+    "sender": "NudgeGenerator",
+    "topic": "system.log",
+    "payload": {
+      "status": "questions_selected",
+      "stage": "NudgeGenerator",
+      "count": 6,
+      "confirmed_only": true
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:23.013104"
+  },
+  {
+    "sender": "NudgeGenerator",
+    "topic": "system.log",
+    "payload": {
+      "status": "nudges_generated",
+      "stage": "NudgeGenerator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:23.318807"
+  },
+  {
+    "sender": "NudgeGenerator",
+    "topic": "system.log",
+    "payload": {
+      "status": "completed",
+      "stage": "NudgeGenerator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:23.318849"
+  },
+  {
+    "sender": "HubOrchestrator",
+    "topic": "hub.state",
+    "payload": {
+      "status": "state_committed",
+      "key": "nudge_result",
+      "producer": "NudgeGenerator"
+    },
+    "msg_type": "state.commit",
+    "timestamp": "2026-06-18T11:51:23.318863",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "commit_nudge_result_1",
+    "correlation_id": "nudge_result",
+    "attempt": 1,
+    "schema_version": "v1"
+  },
+  {
+    "sender": "HubOrchestrator",
+    "topic": "to.Evaluator",
+    "payload": {
+      "status": "dispatched",
+      "task_type": "nudge_quality_gate",
+      "payload_ref": "nudge_result"
+    },
+    "msg_type": "task.dispatch",
+    "timestamp": "2026-06-18T11:51:23.318892",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "nudge_quality_gate_1",
+    "correlation_id": "nudge_quality_gate",
+    "attempt": 1,
+    "schema_version": "v1"
+  },
+  {
+    "sender": "Evaluator",
+    "topic": "system.log",
+    "payload": {
+      "status": "evaluating_nudges",
+      "stage": "Evaluator"
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:23.318905"
+  },
+  {
+    "sender": "Evaluator",
+    "topic": "system.log",
+    "payload": {
+      "status": "nudge_evaluation_done",
+      "stage": "Evaluator",
+      "score": 8,
+      "approved": true
+    },
+    "msg_type": "data",
+    "timestamp": "2026-06-18T11:51:23.624475"
+  },
+  {
+    "sender": "HubOrchestrator",
+    "topic": "hub.state",
+    "payload": {
+      "status": "state_committed",
+      "key": "nudge_evaluation",
+      "producer": "Evaluator"
+    },
+    "msg_type": "state.commit",
+    "timestamp": "2026-06-18T11:51:23.624534",
+    "run_id": "optimized_20260618_115122",
+    "task_id": "commit_nudge_evaluation_1",
+    "correlation_id": "nudge_evaluation",
+    "attempt": 1,
+    "schema_version": "v1"
+  }
+]
