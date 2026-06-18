@@ -3,6 +3,11 @@ Message Bus for inter-agent communication.
 
 Agents publish messages to topics; other agents subscribe and receive them.
 Each message carries a sender, topic, payload, and timestamp.
+
+Improvement: the bus now distinguishes between log events (telemetry) and
+task/result messages (coordination). The publish_task helper sends a message
+with msg_type="task" to a targeted agent topic, making agent-to-agent
+communication real rather than write-only (§2.1.2 / §2.3.3).
 """
 import json
 import time
@@ -45,8 +50,17 @@ class MessageBus:
             for cb in self._subscribers[topic]:
                 cb(entry)
 
+    def publish_task(self, topic, sender, payload):
+        """Publish a task or coordination message (not just a log event)."""
+        msg = Message(sender=sender, topic=topic, payload=payload, msg_type="task")
+        self.publish(msg)
+
     def get_log(self):
         return list(self._log)
+
+    def get_coordination_messages(self):
+        """Return only task/result messages, excluding telemetry logs."""
+        return [m for m in self._log if m.get("msg_type") in ("task", "result")]
 
     def clear_log(self):
         self._log = []

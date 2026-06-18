@@ -29,7 +29,9 @@ class TraceAnalyzerAgent(BaseAgent):
         )
 
     def handle_message(self, msg):
-        pass  # proactive agent, driven by orchestrator
+        payload = msg.get("payload", {}) if isinstance(msg, dict) else {}
+        if payload.get("action") == "run" and payload.get("input_dir"):
+            self.run(payload["input_dir"])
 
     def run(self, input_dir):
         self.send("system.log", {"status": "started", "stage": "TraceAnalyzer"})
